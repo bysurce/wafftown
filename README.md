@@ -1,0 +1,18 @@
+# Waftown
+
+A 3D open-world street-life game that runs in the browser. Three.js and Vite, with no external art or audio files: the city, people, vehicles, textures and sounds are generated in code.
+
+    npm install
+    npm run dev      # local
+    npm run build    # outputs dist/
+
+| File | What it holds |
+| --- | --- |
+| `src/main.js` | Game loop, player, combat, police, traffic, missions, HUD, touch controls |
+| `src/world.js` | City layout, buildings, roads, bridge, collisions |
+| `src/people.js` | Skinned characters, clothing, animation, guns |
+| `src/vehicles.js` | Danfo, keke, okada, cars, police pickup |
+| `src/dialogue.js` | Conversation engine: intents, moods, haggling, replies |
+| `src/sky.js`, `src/audio.js` | Day and night cycle, synthesised sound and radio |
+
+To add lines people can say, edit `G` and `BARK` in `src/dialogue.js`. To add story steps, edit `STEP` and `talkMission` in `src/main.js`.
