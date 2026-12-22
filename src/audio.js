@@ -19,13 +19,13 @@ export const sfx = {
 export function engine(on, rpm, siren) { if (!C) return; const t = C.currentTime; engG.gain.setTargetAtTime(on ? .075 : 0, t, .08); eng.frequency.setTargetAtTime(38 + rpm * 100, t, .05); eng.b.frequency.setTargetAtTime(19 + rpm * 50, t, .05); engF.frequency.setTargetAtTime(230 + rpm * 900, t, .05); sirG.gain.setTargetAtTime(siren * .05, t, .2); }
 export const nextStation = () => { station = (station + 1) % 4; return !station && song ? 'Background: ' + song.name : STATIONS[station]; }; let inCar = false; export const setInCar = v => { if (v && !inCar && !station && !song) station = 1; inCar = v; }
 // Background song. THEME is the built-in track for every player (a licensed file in public/, e.g. './theme.mp3').
-// Without it, each player can add their own song; it stays in their browser and is never uploaded.
-const THEME = null, THEME_NAME = 'Wafftown theme'; let song = null, el, songG, talking = false; export const songName = () => song?.name || '';
+// Each player can swap in their own song; it stays in their browser and is never uploaded.
+const THEME = './theme.mp3', THEME_NAME = 'Situation Room by Erigga ft. Brenny Jones'; let song = null, el, songG, talking = false; export const songName = () => song?.name || '', ownSong = () => !!song?.own;
 const db = f => new Promise((ok, no) => { const r = indexedDB.open('wafftown', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = () => no(r.error); r.onsuccess = () => { const q = f(r.result.transaction('s', 'readwrite').objectStore('s')); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }; });
-function useSong(src, name) { song = { name }; if (!el) { el = new Audio(); el.loop = true; } el.src = src; station = 0; startSong(); }
-export async function loadSong() { try { const f = await db(s => s.get('song')); if (f?.blob) { useSong(URL.createObjectURL(f.blob), f.name); return; } } catch { } if (THEME) useSong(THEME, THEME_NAME); }
+function useSong(src, name, own = true) { song = { name, own }; if (!el) { el = new Audio(); el.loop = true; } el.src = src; station = 0; startSong(); }
+export async function loadSong() { try { const f = await db(s => s.get('song')); if (f?.blob) { useSong(URL.createObjectURL(f.blob), f.name); return; } } catch { } if (THEME) useSong(THEME, THEME_NAME, false); }
 export async function setSong(file) { const name = file.name.replace(/\.[^.]+$/, '').replace(/_/g, ' ').slice(0, 40); useSong(URL.createObjectURL(file), name); try { await db(s => s.put({ blob: file, name }, 'song')); return true; } catch { return false; } }
-export async function clearSong() { el?.pause(); song = null; try { await db(s => s.delete('song')); } catch { } }
+export async function clearSong() { el?.pause(); song = null; try { await db(s => s.delete('song')); } catch { } if (THEME) useSong(THEME, THEME_NAME, false); }
 function startSong() { if (!C || !el || !song) return; if (!songG) { songG = C.createGain(); songG.gain.value = 0; C.createMediaElementSource(el).connect(songG).connect(master); } el.play().catch(() => { }); }
 export const setTalking = v => talking = v;
 function mixSong() { if (!songG || !song) return; const radio = station && inCar; songG.gain.setTargetAtTime(radio || document.hidden ? 0 : talking ? .09 : inCar ? .42 : .3, C.currentTime, .35); if (el.paused && !document.hidden) startSong(); if (document.hidden && !el.paused) el.pause(); };
