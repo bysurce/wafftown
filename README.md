@@ -1,6 +1,6 @@
 # Wafftown
 
-A 3D open-world street-life game set in Warri, Delta State. It runs in the browser. Three.js and Vite, with no external art or audio files: the city, people, vehicles, textures and sounds are generated in code.
+A 3D open-world street-life game set in Warri, Delta State. It runs in the browser. Three.js and Vite, the city, vehicles, textures and sounds are generated in code.
 
     npm install
     npm run dev      # local
@@ -16,3 +16,7 @@ A 3D open-world street-life game set in Warri, Delta State. It runs in the brows
 | `src/sky.js`, `src/audio.js` | Day and night cycle, synthesised sound and radio |
 
 To add lines people can say, edit `G` and `BARK` in `src/dialogue.js`. To add story steps, edit `STEP` and `talkMission` in `src/main.js`.
+
+## Characters
+
+Bodies are baked offline by `tools/build_people.py` into `public/people.bin` and `public/skin_*.jpg` from the MakeHuman base mesh and shape targets (CC0, via the `anny` Python package). The script expects that package unpacked next to it in `anny_x/`, and the `meshoptimizer` npm package.
