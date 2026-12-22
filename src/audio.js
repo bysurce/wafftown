@@ -6,7 +6,7 @@ export function initAudio() {
   noiseB = C.createBuffer(1, C.sampleRate, C.sampleRate); const d = noiseB.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
   eng = C.createOscillator(); eng.type = 'sawtooth'; const e2 = C.createOscillator(); e2.type = 'square'; engF = C.createBiquadFilter(); engF.type = 'lowpass'; engF.frequency.value = 300; engG = C.createGain(); engG.gain.value = 0; eng.connect(engF); e2.connect(engF); engF.connect(engG).connect(master); eng.start(); e2.start(); eng.b = e2;
   const s = C.createOscillator(), l = C.createOscillator(), lg = C.createGain(); s.type = 'triangle'; s.frequency.value = 900; l.frequency.value = .45; lg.gain.value = 320; l.connect(lg).connect(s.frequency); sirG = C.createGain(); sirG.gain.value = 0; s.connect(sirG).connect(master); s.start(); l.start();
-  const n = C.createBufferSource(); n.buffer = noiseB; n.loop = true; const f = C.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 240; const g = C.createGain(); g.gain.value = .035; n.connect(f).connect(g).connect(master); n.start(); musG = C.createGain(); musG.gain.value = .3; musG.connect(master); setInterval(sched, 60);
+  const n = C.createBufferSource(); n.buffer = noiseB; n.loop = true; const f = C.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 240; const g = C.createGain(); g.gain.value = .035; n.connect(f).connect(g).connect(master); n.start(); musG = C.createGain(); musG.gain.value = .3; musG.connect(master); setInterval(sched, 60); startSong();
 }
 export const toggleMute = () => { muted = !muted; if (master) master.gain.value = muted ? 0 : .7; return muted; };
 function tone(f, t, d, v, type = 'sine', to, out = master) { const o = C.createOscillator(), g = C.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0008, t + d); o.connect(g).connect(out); o.start(t); o.stop(t + d + .02); }
@@ -17,8 +17,20 @@ export const sfx = {
   cash() { if (!C) return; [880, 1174, 1568].forEach((f, i) => tone(f, C.currentTime + i * .07, .22, .16)); }, ui() { if (C) tone(620, C.currentTime, .07, .09, 'triangle'); }, voice(p = 1) { if (!C) return; for (let i = 0; i < 6; i++) tone((130 + Math.random() * 70) * p, C.currentTime + i * .085, .075, .07, 'sawtooth', 110 * p); }, win() { if (!C) return; [523, 659, 784, 1046].forEach((f, i) => tone(f, C.currentTime + i * .13, .45, .18, 'triangle')); }, reload() { if (!C) return; noise(C.currentTime, .05, .4, 3000, 'highpass'); noise(C.currentTime + .28, .06, .5, 2200, 'highpass'); }, empty() { if (C) noise(C.currentTime, .03, .3, 4000, 'highpass'); }, step() { if (C) noise(C.currentTime, .05, .05, 700); }
 };
 export function engine(on, rpm, siren) { if (!C) return; const t = C.currentTime; engG.gain.setTargetAtTime(on ? .075 : 0, t, .08); eng.frequency.setTargetAtTime(38 + rpm * 100, t, .05); eng.b.frequency.setTargetAtTime(19 + rpm * 50, t, .05); engF.frequency.setTargetAtTime(230 + rpm * 900, t, .05); sirG.gain.setTargetAtTime(siren * .05, t, .2); }
-export const nextStation = () => { station = (station + 1) % 4; return STATIONS[station]; }; let inCar = false; export const setInCar = v => { if (v && !inCar && !station) station = 1; inCar = v; };
+export const nextStation = () => { station = (station + 1) % 4; return !station && song ? 'Background: ' + song.name : STATIONS[station]; }; let inCar = false; export const setInCar = v => { if (v && !inCar && !station && !song) station = 1; inCar = v; }
+// Background song. THEME is the built-in track for every player (a licensed file in public/, e.g. './theme.mp3').
+// Without it, each player can add their own song; it stays in their browser and is never uploaded.
+const THEME = null, THEME_NAME = 'Wafftown theme'; let song = null, el, songG, talking = false; export const songName = () => song?.name || '';
+const db = f => new Promise((ok, no) => { const r = indexedDB.open('wafftown', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = () => no(r.error); r.onsuccess = () => { const q = f(r.result.transaction('s', 'readwrite').objectStore('s')); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); }; });
+function useSong(src, name) { song = { name }; if (!el) { el = new Audio(); el.loop = true; } el.src = src; station = 0; startSong(); }
+export async function loadSong() { try { const f = await db(s => s.get('song')); if (f?.blob) { useSong(URL.createObjectURL(f.blob), f.name); return; } } catch { } if (THEME) useSong(THEME, THEME_NAME); }
+export async function setSong(file) { const name = file.name.replace(/\.[^.]+$/, '').replace(/_/g, ' ').slice(0, 40); useSong(URL.createObjectURL(file), name); try { await db(s => s.put({ blob: file, name }, 'song')); return true; } catch { return false; } }
+export async function clearSong() { el?.pause(); song = null; try { await db(s => s.delete('song')); } catch { } }
+function startSong() { if (!C || !el || !song) return; if (!songG) { songG = C.createGain(); songG.gain.value = 0; C.createMediaElementSource(el).connect(songG).connect(master); } el.play().catch(() => { }); }
+export const setTalking = v => talking = v;
+function mixSong() { if (!songG || !song) return; const radio = station && inCar; songG.gain.setTargetAtTime(radio || document.hidden ? 0 : talking ? .09 : inCar ? .42 : .3, C.currentTime, .35); if (el.paused && !document.hidden) startSong(); if (document.hidden && !el.paused) el.pause(); };
 function sched() {
+  mixSong();
   if (!C || !station || !inCar) { nextT = 0; return; } const S = [0, 104, 116, 112][station], q = 60 / S / 4; if (nextT < C.currentTime) nextT = C.currentTime + .05;
   while (nextT < C.currentTime + .2) {
     const s = step % 16, bar = Math.floor(step / 16) % 4, t = nextT, o = musG, root = [[220, 174.6, 261.6, 196], [261.6, 349.2, 392, 261.6], [196, 233.1, 174.6, 220]][station - 1][bar];
