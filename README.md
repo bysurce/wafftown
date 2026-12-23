@@ -12,6 +12,7 @@ A 3D open-world street-life game set in Warri, Delta State. It runs in the brows
 | `src/world.js` | City layout, buildings, roads, bridge, collisions |
 | `src/people.js` | Skinned characters, clothing, animation, guns |
 | `src/vehicles.js` | Keke, minibus, okada, cars, police pickup |
+| `src/life.js` | Roles, work, food, sleep, canoe crossing, businesses, menus |
 | `src/dialogue.js` | Conversation engine: intents, moods, haggling, replies |
 | `src/sky.js`, `src/audio.js` | Day and night cycle, synthesised sound and radio |
 
