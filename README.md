@@ -21,3 +21,6 @@ To add lines people can say, edit `G` and `BARK` in `src/dialogue.js`. To add st
 ## Characters
 
 Bodies are baked offline by `tools/build_people.py` into `public/people.bin` and `public/skin_*.jpg` from the MakeHuman base mesh and shape targets (CC0, via the `anny` Python package). The script expects that package unpacked next to it in `anny_x/`, and the `meshoptimizer` npm package.
+
+## Airport Road
+`src/airport.js` holds the real centreline of Airport Road, Warri (Airport Junction to past Ugboroke) at true scale. It is built in 200 m pieces as the player approaches and freed when far behind.
