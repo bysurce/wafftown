@@ -3,7 +3,7 @@ import { clamp, lerp } from './util.js';
 const mix = (a, b, t) => new THREE.Color(a).lerp(new THREE.Color(b), t);
 export class Sky {
   constructor(scene, renderer, shadowSize) {
-    this.scene = scene; this.hour = 16.9; this.night = 0;
+    this.scene = scene; this.hour = Sky.now(); this.night = 0;
     this.u = { sun: { value: new THREE.Vector3() }, top: { value: new THREE.Color() }, hor: { value: new THREE.Color() }, glow: { value: new THREE.Color() }, night: { value: 0 }, time: { value: 0 } };
     const mat = new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, fog: false, uniforms: this.u,
@@ -28,8 +28,10 @@ export class Sky {
     scene.add(this.sun, this.sun.target, this.hemi); scene.fog = new THREE.FogExp2('#fff', .0024);
     this.pm = new THREE.PMREMGenerator(renderer); this.envScene = new THREE.Scene(); this.envDome = new THREE.Mesh(this.dome.geometry, mat); this.envDome.frustumCulled = false; this.envScene.add(this.envDome); this.envT = 99;
   }
-  update(dt, px, pz, rate = 1) {
-    this.hour = (this.hour + dt / 45 * rate) % 24; this.u.time.value += dt;
+  // Hour of day on the player's own device, so the town follows their local time zone
+  static now() { const d = new Date(); return d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600; }
+  update(dt, px, pz) {
+    this.hour = this.fixed ?? Sky.now(); this.u.time.value += dt;
     const a = (this.hour - 6) / 12 * Math.PI, el = Math.sin(a), s = this.u.sun.value.set(Math.cos(a) * .86, el, .38).normalize();
     const day = clamp((el + .06) / .4, 0, 1), dusk = clamp(1 - Math.abs(el - .08) / .42, 0, 1); this.night = clamp((.1 - el) / .22, 0, 1); this.u.night.value = this.night;
     this.u.top.value.copy(mix('#050a1e', '#2f74c4', day)).lerp(new THREE.Color('#4f7fc0'), dusk * .55);
@@ -37,10 +39,11 @@ export class Sky {
     this.u.glow.value.copy(mix('#ffe2b0', '#ff8a3c', dusk));
     const moon = el < .02;
     this.sun.position.set(px, 0, pz).addScaledVector(moon ? new THREE.Vector3(-.4, .75, .5) : new THREE.Vector3(s.x, Math.max(s.y, .1), s.z).normalize(), 200); this.sun.target.position.set(px, 0, pz);
-    this.sun.color.copy(moon ? new THREE.Color('#7f9be0') : mix('#fff3dd', '#ff9d52', dusk)); this.sun.intensity = moon ? .9 : lerp(.5, 3.9, clamp(el / .3, 0, 1));
-    this.hemi.intensity = lerp(.95, .55, day); this.hemi.color.copy(mix('#34447c', '#cfe2f5', day));
-    this.scene.fog.color.copy(this.u.hor.value).multiplyScalar(.92); this.scene.environmentIntensity = lerp(.75, .72, day);
+    this.sun.color.copy(moon ? new THREE.Color('#7f9be0') : mix('#fff3dd', '#ff9d52', dusk)); this.sun.intensity = moon ? 1.25 : lerp(.5, 3.9, clamp(el / .3, 0, 1));
+    this.hemi.intensity = lerp(1.5, .55, day); this.hemi.color.copy(mix('#34447c', '#cfe2f5', day));
+    this.scene.fog.color.copy(this.u.hor.value).multiplyScalar(.92); this.scene.environmentIntensity = lerp(1.05, .72, day);
     this.envT += dt; if (this.envT > 6) { this.envT = 0; const o = this.env; this.env = this.pm.fromScene(this.envScene, .02, .1, 100); this.scene.environment = this.env.texture; o?.dispose(); }
   }
+  day() { return new Date().toLocaleDateString('en-GB', { weekday: 'short' }); }
   clock() { const h = Math.floor(this.hour), m = Math.floor(this.hour % 1 * 60); return `${(h % 12) || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; }
 }
