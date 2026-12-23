@@ -25,7 +25,7 @@ export class Sky {
     this.sun = new THREE.DirectionalLight('#fff', 3); this.sun.castShadow = shadowSize > 0;
     if (shadowSize) { this.sun.shadow.mapSize.set(shadowSize, shadowSize); const c = this.sun.shadow.camera; c.left = c.bottom = -75; c.right = c.top = 75; c.near = 10; c.far = 420; this.sun.shadow.normalBias = .06; this.sun.shadow.bias = -.0004; }
     this.hemi = new THREE.HemisphereLight('#bcd', '#6b5642', .6);
-    scene.add(this.sun, this.sun.target, this.hemi); scene.fog = new THREE.FogExp2('#fff', .0024);
+    scene.add(this.sun, this.sun.target, this.hemi); scene.fog = new THREE.FogExp2('#fff', .0031);
     this.pm = new THREE.PMREMGenerator(renderer); this.envScene = new THREE.Scene(); this.envDome = new THREE.Mesh(this.dome.geometry, mat); this.envDome.frustumCulled = false; this.envScene.add(this.envDome); this.envT = 99;
   }
   // Hour of day on the player's own device, so the town follows their local time zone

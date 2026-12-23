@@ -1,0 +1,686 @@
+|mcciver roundabout|-3306,3857
+h|Delta Palace Hotel|-2026,496
+b|First Bank of Nigeria|-4069,-2077
+f|Kobay Ventures Filling Station|-4162,-2608
+f|FORMAS Filling Station|-344,559
+|Lajufav Nigeria Limited|-1692,-2592
+b|United Bank of Africa|-4453,1642
+v|Lucy Plaza|-4079,-1954
+s|Mount Horeb Schools|-1211,525
+v|WILBEN|-1239,-1805
+w|Jehovah's Witnesses|-3815,2602
+h|Mega Hilton Hotel|-3709,-2611
+f|Agba Sol Night. Ltd|-2922,-2033
+f|Joceco Filling Station|-4079,-2241
+t|X-class Links|8,-338
+w|RCCG|-2161,1080
+w|RCCG|-121,-1243
+w|WLBC Teaching Center|-3614,1299
+h|Iye Suite|-4947,-2608
+h|Edo Guest House|-5052,-2585
+h|De Lavid Hotel|-4698,-2609
+f|St Luke Petroleum|-735,-79
+m|Pinnacle Ace Health Center|-772,-198
+|Tilcor Roof Makers|-1205,400
+m|Mount Zion Faith Clinic|-2165,1048
+s|Excel Montissori School|-558,-538
+s|Crystolite School|-515,-602
+|Wesco Engineering Limited|-357,540
+|Overere Electronics Plaza|-785,-55
+f|Tezinos Oil Filling Station|-1409,-1837
+|Synergy Center|-1959,-2093
+f|NNPC Filling Station|-5839,-2605
+f|New Bridge Light Petroleum|-3977,1085
+w|RCCG|-3135,1189
+w|RCCG|-3779,1455
+s|Aunty Pat School|-3939,1599
+r|Sizzlers|-4131,-2613
+v|Divine Favour Plaza|-4035,-2471
+|Children's World and Motherhood Shop|-3123,-1987
+b|Diamond Bank|-330,528
+w|Christ Embassy|217,344
+w|RCCG|-1195,551
+|Enerhen Motel|-266,2032
+w|CCCG|-397,-1380
+|Word of Faith School|-1128,-1778
+v|Rhami Plaza|-1040,-1760
+w|SWGGA|-442,-1422
+v|Ken Complex|-1905,-2031
+|Office of Accountant General|-1569,-1912
+r|Sizzlers|1796,-2487
+v|Lilly's Place|-6413,1857
+f|Admuscon Filling Station|-2722,2884
+v|Territ Place|-3137,-1985
+v|Grace and Favor Plaza|-2632,-2081
+f|Forte Oil|-1137,190
+v|Naomi Shopping Mall|-181,-205
+v|GEM Stone Place|-1587,417
+|Ugborikoko Community Town Hall|-1867,511
+|Samsung|-340,504
+s|Children Foundation Nur and Pri School|-1139,549
+|Auto Center|-1196,376
+s|Eunandy Learning Center|-1229,512
+|Cummins Generator|-1117,140
+v|Almarence Business Plaza|-617,-1582
+|Canaan Domain|-894,-2588
+v|Gemstone Ultramart|2328,5094
+f|Delta Gasoline Filling Station|3180,-2789
+|Eco Gemini Foods|-5858,-2559
+b|Wema Bank - Warri|-2694,3267
+w|Chosen Divine Mission|-2573,660
+h|Hill Views Hotel and Suites|-3376,843
+|Oriways Investment|-3054,1310
+|Samsedi Electrical|-4136,-1717
+v|POWA Plaza|-4065,-2501
+f|CVC Filling Station|-4706,-2576
+w|RCCG|-2058,645
+|Shehu Usman Motors|-825,-28
+|Damian Motors|-1342,290
+f|NNPC Filling Station|-1251,-1840
+v|Agnes Plaza|-372,-1354
+h|Dakpo Jones Hotel|522,-1891
+r|Dulcet Restaurant|-564,-1534
+s|Maryland Intl. School|-336,-2281
+v|Ofose Building|-1634,-1941
+f|NELMIC Filling Station|-5088,-2608
+|Samsung|-3817,911
+h|Seko Hotels|-3873,973
+h|Princess Esilokun Guest House|-4855,2044
+|Kiten Kiddos|-3268,952
+v|Victoria Plaza|-2759,-2085
+v|Departmental Stores|-1945,518
+v|Our Lady's Shopping Mall|-1847,520
+w|RCCG|-20,-987
+s|Esedo Primary School III|180,-700
+r|Eaters Renaissance|323,662
+|GIDI-PEZ|-958,81
+v|Robinson Plaza Warri|-2221,2173
+f|TEA Filling Station|-1943,-2089
+|Peniel Tourist Resort|-1929,-2083
+s|Precious Seeds Academy|-975,-1744
+w|WPGC|-335,-2064
+v|El-Vanna Supermarket|-1999,-2115
+f|Falcon Bay Oil Filling Station|2158,-3032
+b|Ecobank Main Market Branch, Warri|-3850,3606
+w|RCCG|-2569,511
+s|Izisco Obos|-2448,996
+w|Tabitha Prayer Ministry|-2468,935
+|CTPC|-2625,372
+w|Divine Church of God|-2858,1203
+w|Christ Practitioner Church|-3620,1268
+h|Tikes Guest House|-2720,-2097
+r|Kom Chop|-2625,-2123
+|Aghwotu Group of Company|-2615,-2083
+r|Fountains Food|-3142,-1947
+f|Conoil Filling Station|1268,5148
+f|Forte Oil Filling Station|-74,-232
+f|NELMIC Filling Station|-862,3
+|DIP SEA|-372,-193
+w|Corner Stone Christain Church|36,-952
+m|Capitol Hill Clinic|-1998,509
+|African Fashion Housy|-1056,112
+h|Okuemi Hotels|-1637,199
+|DDPA Estate Office|-1444,304
+s|Ericbrain Schools|-2132,1319
+f|Total Filling Station|466,-2477
+|Oyedor|-1949,-2048
+|Thermocool Showroom|-341,-1327
+v|Winnies Ultra Mall|-2049,-2097
+v|Tonic Plaza|-610,-1626
+f|St. Luke Pet. Ltd. Filling Station|-488,-1460
+v|Owa Unik Plaza|-1532,-1862
+s|Picfleur Montessori and High School|-360,-2359
+v|Paumar Plaza|-332,-1698
+|Fatola Motors|-150,-2590
+p|Daudu Police Station|-3016,4102
+f|PEMOK Night. Ltd|-4027,1142
+f|Amefua Investment Filling Station|-2437,1089
+s|Palace School|-2470,1028
+w|The Church of Christ|-2727,1185
+v|PS Plaza|-3069,1236
+w|RCCG|-3571,1687
+m|Cheers Medical and Diagontics Center|-3641,1291
+w|Christ Representative Mission|-3555,1207
+|Toksman|-3983,1603
+s|Springwell School|-2585,1138
+f|Ascon Filling Station|-2536,-2148
+v|D$E Complex|-2970,-2028
+b|Access Bank|-315,550
+|TOKSMANN|-1824,530
+b|Keystone Bank|-363,372
+t|Multi Line|-342,323
+t|Safe Transport Line|-2,-303
+h|Semos Hotel|347,644
+f|Forte Oil|-1110,182
+|Formula 1 Motors|-640,-108
+m|POHP Physiotherapy Clinic|-2279,1048
+v|Goodnews Event Hall|-2036,-2134
+b|Eco Bank|-644,-1600
+h|Oru Standard Hotel|-830,-1750
+v|Up Delta|-434,-1465
+|Evuovo Social Center|-1113,-1814
+|Uzor Const. And Furniture|-329,-2582
+t|Dominion Express Motors|1396,-1701
+v|Oga Plaza|-4045,1161
+|Nigerian Breweries Demand Center|-2539,355
+s|Best Foundation Nur and Pri School|-2498,946
+s|Roof Computer Academy|-3968,1588
+|Enek Plaza Electrical|-4138,-1732
+s|State School Okugbe Primary School|-4006,-1813
+v|Tivo Supermarket|-1553,381
+w|Catholic Church of Divine Mercy|-1154,537
+w|RCCG|-1378,315
+v|Manuex Plaza|-215,-1248
+w|GCCl|-534,-1501
+k|Ogbe-Ijaw Market|-3796,3697
+w|RCCG|-2328,1025
+h|Yins Hotel and Suites|-3872,1548
+v|Jaak Plazay|-3951,1571
+v|De Rock Shopping Mall|-2513,-2156
+s|Edulyn College|-2788,-2081
+f|Matrix Filling Station|1453,5360
+f|NNPC Filling Station|-314,-202
+t|AKTC|-13,-265
+t|Aduvie Motors|64,-483
+f|A. A. Rano Filling Station|86,-544
+|Hi Tech Distributors|-663,-97
+s|Ejiro Schools|-2196,1028
+|Patonia Furniture|-1744,533
+w|RCCG|-367,-2281
+h|E J Hotels|-6848,1855
+r|Fantaza|-3911,1023
+|Class Motors|-4079,1198
+b|Amjuunique Microfinance Bank|-2656,375
+v|Jarman Plaza|-3121,537
+f|Cumono Ventures Filling Station|-3627,-1833
+f|Godstime Pet. Filling Station|-4043,-1811
+h|Canewood Hotel|-2818,-2074
+b|Stanbic IBTC Bank|-341,424
+t|GIGM|-8,-276
+|JIM Travel Agency|-202,136
+w|Faith Victory Church|182,335
+s|Maranatta Schools|-1076,170
+f|Ovoh Filling Station|18,1928
+h|El-Havanah Hotel|-2161,-2142
+k|Igbo Market|-3444,3413
+r|AJ Fast Food|-3804,905
+s|Eagle West School|-3656,1740
+h|Oasis Place|-3712,1777
+f|French Joga Nig. Ltd Filling Station|-4022,-2529
+b|Keystone Bank|-392,445
+v|Jotra Interiors|-251,-209
+t|Libra Motors|-15,-252
+v|Club Edge|-278,621
+b|Union Bank|-103,-63
+w|First Baptist Church|609,-1049
+|Rufes Amusement Park|128,-52
+|Glory Line Park|358,-925
+s|Brainville Intl. School|-980,637
+|Isoko Plant and Associates|-1326,230
+w|The African Church|815,-1092
+v|Futeb Plaza|447,-2635
+f|Awenode Filling Station|1396,-1583
+v|Hi-Praise Plaza|-1651,-1899
+|Okayogbane Motors|141,-2586
+|Sa-Kay Motors|-227,-2585
+|Thermocool Showroom|467,-2176
+|Aghogho Motors|-207,-2585
+v|Peter and Sons Plaza|3799,4253
+f|Choilee Filling Station|3608,4379
+f|Kobay Filling Station, Warri|-6442,1820
+f|Martrix Filling Station|-4340,1455
+f|Pagson Motors Filling Station|-2805,407
+w|Christ Embassy St. Mary|-2776,454
+w|St Mark Church|-3455,1169
+|Ekpan District Customary Court|-4142,-1825
+f|Borosa Filling Station|-2321,-2153
+v|Ugborikoko Market|-1924,476
+f|Conoil|44,-418
+s|Royal Heritage School|-227,191
+|A. G. H Trust Motors|103,127
+r|Kom Chop|-1022,146
+w|Christ Embassy|-2026,577
+w|Trinity Christian Pavilion|-1219,174
+w|Channel of Life Ministry|-2131,1346
+v|Golden Gate Plaza|-873,-1769
+w|Healing Sunday|-2207,-2210
+w|Foursquare Gospel Church|-324,-1781
+p|A Division|-4930,2969
+b|FCMB|-2824,467
+m|Solar Clinic|-3463,732
+|Event Center|-3342,1517
+s|Montessori International School|-3531,682
+m|Sage Clinic|-3455,1597
+m|Lakeland Specialist Clinic|-730,-138
+f|Ayenayeri Filling Station|-1616,435
+|DHL Courier Service|-487,1475
+f|Walter Oil Service|-311,-786
+w|Christ Apostolic Church|-2136,971
+|Motor Licensing Office|-672,-1681
+f|Jelicopet Nig. Ltd|-787,-1683
+|Sunnok Furniture|-2093,-2574
+f|Matrix Filling Station|1903,-2579
+m|Rapha Specialist Children Clinic|-2663,429
+v|Emetiego Plaza|-4104,-2625
+|Photo Asset|-3833,-1811
+|Pakej Oil and Gas|-3074,-1952
+b|First Bank of Nigeria|-91,-78
+w|New Destiny Church|-1304,510
+h|Home Cottage Hotel|-1162,-1831
+f|Chit-Lish Filling Station|-2278,-2216
+|Caterpillar|-2012,-2574
+b|Zenith Bank|1407,-1610
+r|Fantaza Fast Food|3586,4342
+p|A Division Police Station Warri|-4925,2959
+|safari/the hive restaurant|-3909,1027
+|Omatseye Plaza|-2468,1057
+f|Chi Tim Filling Station|-5855,-2570
+|PDP Secretariat|-3056,465
+f|Oando Filling Station|-31,-366
+w|Christ Anglican Church|205,-709
+w|God's Grace Ministry|112,-594
+h|Okuemi Hotels|-1743,412
+|FIRS|488,-2393
+w|RCCG|-2131,-2124
+|Cussons|498,-2324
+w|Kingdom Hall of Jehovah Witness|-2655,4411
+f|Total Filling Station|-4453,1552
+f|Senior Staff Cop Filling Station|-4112,143
+v|Idama Plaza|-4071,1738
+m|Romee Eye Clinic|-4492,1635
+h|Hotel de Mark|61,-452
+s|Nile Nus and Pri Montessori School|135,223
+s|Zicla Intl. School|-1729,350
+f|Mobil|-796,2007
+h|Recozee Hotel|-841,-2575
+f|Manz Petrol Filling Station|-2195,-2147
+h|Henalik Hotel and Suites|-308,-2579
+f|Livelong Filling Station|1407,-1605
+|school field|-3650,3514
+v|Dandani|-3012,452
+|Ozma Nig Ltd|-3418,1143
+f|FORMAS Filling Station|-2828,-2014
+s|State School, Eyabugbe Primary School|-2027,449
+f|Mobil Filling Station|-22,-216
+h|Baileyz Hotel|79,-22
+s|Standard High School|-2099,-2108
+h|Fenaga Hotel|-279,-2578
+b|Diamond Bank|-4408,1623
+w|Christ Apostolic Church|-2533,656
+w|El-Shaddai Gospel Liberation Ministry|-2511,762
+s|Flomatry Intl. Group of Schools|-3615,1327
+f|Total Filling Station|-3787,1794
+s|Hussey College Warri|-3472,2515
+h|Manuex Cooperate Suites|-2428,-2121
+b|FCMB|-225,747
+w|House of Praise Bible Church|-716,554
+b|Heritage Bank|425,-2406
+f|Conoil Filling Station|868,-2990
+s|Grace Fountain School|-870,-1707
+v|Jakpa Small Market|-588,-1623
+h|Hotel De Merris|-257,-2578
+r|Chicken Replubic|-3784,895
+h|Hotel Charles David Lot|-2578,451
+m|Island Clinic|-2511,1126
+v|Igbiki Shopping Plaza|-3507,679
+b|Eagle Flight Micro Finance Bank|-5062,1950
+v|EKOWA Mansion|-157,65
+|Vincent Intl. Services|237,532
+h|Paragon Suites and Hotel|-2193,1105
+f|Foyal Filling Station|-690,2025
+f|Aribet Ventures Filling Station|-373,-2576
+v|Manuel Place|-1701,-1913
+|Uwessan Motors|-987,-1800
+v|Robinson Gbagi Plaza|2236,-3002
+s|Ojojo Primary School|-3659,3518
+|Nissan Motors|-227,730
+|Airtel|-251,657
+b|Zenith Bank|-365,1199
+s|Staford House Intl. College|131,32
+f|Bonosik Oil and Gas Filling Station|-2099,1272
+|Continental Olive Hall|-376,-2303
+v|KFT Place|-3821,280
+v|NNPC Housing Multipurpose Coop Society|-3443,1091
+w|The United Church of Christ Inc|-2557,1144
+v|Otobo Plaza|-2465,-2108
+h|Eliko Hotel|-4060,-2632
+w|God's Kingdom Society|-1719,2867
+f|Kinmason Pet Filling Station|-1236,173
+w|LGLC|-72,-1109
+w|Winners Baptist Church|-368,-1971
+r|Tee and Tee Bar|-176,-1186
+|Children with Special Needs|-197,-2575
+s|Edulyn School|-2872,-2071
+b|Skye Bank|-233,225
+s|Love Pat Academy|121,-926
+s|Maryland Group of Schools|-1939,-2566
+w|CDHA|1752,5476
+f|Jebale Pet. and Gas Filling Station|-6316,-2834
+k|Mcciver Mrket|-3642,3813
+|The J Innovation|-3354,608
+s|Ekpan Secondary School|-3727,-1883
+|SCOA Motors|-230,706
+m|Children's Ward GH|-5030,3070
+m|Regal Hospital|-2137,-2198
+f|Ovus Nig. Ltd|-4000,-2635
+r|Sizzler Fast Food|-1661,463
+s|Ochuks Academy|-2057,706
+s|Highhills|-671,-280
+|Uvwie Customary Court|-1677,249
+|Uwvie LGC|828,-2763
+v|NAPPMD|-541,-1485
+b|Zenith Bank|438,-2277
+m|Peerless Hospital|-1778,-2032
+|Multichoice Nigeria|-3223,495
+p|NPF Ekpan|-4090,-2560
+h|Hotel De Great|-2444,-2191
+w|Grail Center|-2393,-2124
+s|Seat of Wisdom Model School|-3275,-1898
+|St. Anne Orphanage|74,-51
+v|The Lords Plaza|-1662,338
+v|Sherri Plaza|388,-2569
+|Caterpillar|-3197,572
+b|Zenith Bank|-2793,-2014
+h|TM PALACE Hotel|-739,-49
+b|Union Bank|-1021,58
+|Mandillas Ent. Ltd|-310,390
+f|Rank Oil and Gas Filing Station|509,-1832
+f|Ogale Nig. Filling Station|1724,5495
+h|Cyprain Hotel and Sutes|-5396,-2756
+s|Holy Family Schools|-3308,514
+|O'Secul Engineering|-3573,1752
+w|RCCG|-3285,1548
+b|Ecobank|-242,256
+w|Keystone Bank|556,-1513
+w|St. Andrew's Anglican Church|-3548,3135
+f|Conoil|-4150,3420
+b|First Bank of Nigeria|-3230,583
+w|Living Hope Covenant Church|-2969,-1964
+w|Christ Faith Bible Ministry|-2200,944
+b|Ecobank|428,-2318
+b|Diamond Bank|-6198,-2296
+|SG Jones Nig Ltd|-3401,626
+b|Stanbic IBTC|-264,305
+f|Pato Ohis Filling Station|298,506
+s|Top Nursery and Primary School|-2209,972
+w|RCCG|-967,-1718
+|Km 3 Refinery Road|-2046,-2559
+s|Ojojo Primary School, Warri|-3647,3528
+s|State School of Nursing|-4224,1203
+b|United Bank of Africa|-232,675
+v|Homey Choice Restaurant|-322,230
+b|Fidelity Bank|-288,354
+s|Holy Martyrs of Uganda Seminary|152,-106
+r|NNPC Junior Staff Club|-1699,162
+m|Dayspring Clinic|-1704,343
+b|RCCG|548,-1552
+w|RCCG|1793,5429
+|Liquidian Spirit and Wine|-3377,622
+f|Asolyn Filling Station|-2986,527
+s|Blueville County Schools|-266,-1863
+w|Sacred Heart Cathedral|-3568,3523
+s|Ugboroke Primary School|-3872,134
+m|Galway Skane Hospital|-3435,1868
+m|Avenue Specialist Hospital|-4177,1704
+f|AP Filling Station|388,-2540
+m|Onome Acapuncture and Medical Center|-481,-1545
+k|Dore Numa Market|-3898,3586
+s|Divine Grace Schools|-889,651
+f|FE and S Filling Station|3697,4270
+s|Uwangue College Warri|-3849,3181
+f|New Citizen Filling Station|-4054,-734
+h|Siro Hotel|-2127,1038
+m|Mudiaga Faith Clinic|-2056,-2067
+f|Forte Oil|892,4622
+m|Maternal and Child Care GH|-5106,3167
+b|Union Bank of Nigeria|-4327,3347
+s|Ford|-3266,1550
+s|Our Lady High School|-165,-109
+k|Ogbe-ijaw Market Warri|-3825,3725
+s|Mother of Redeemer Cat. Sec School|78,-336
+s|Dynamic Schools|-2216,946
+t|Sunny Eru Motors|1823,-2381
+s|Sure Success School|-3254,1895
+s|Eagles Height International School|-5245,1808
+t|Delta Park|550,-2933
+h|Kutz Guest House and Bushbar|-548,-634
+k|Warri Main Market|-3903,3597
+s|State School Olodi Primary School|-2595,2146
+s|Ikengbuwa Primary School|-4909,1981
+h|Silver Link Hotel|1471,4570
+k|MCCIVER Market|-3692,3787
+k|SAND SAND Market|-3755,3577
+s|Peak Extra Moral Lesson|-3203,965
+t|Aghofure Motors|2026,-2714
+m|Estate Specialist Hospital|-2787,1256
+h|Optimals Lounge and Hotels|-2002,-416
+s|Mogho Primary School|-3695,3098
+s|Nana College Warri|-4486,2692
+m|B. U Clinic|-2068,852
+f|Wilmas Filling Station|-630,-2536
+##
+Ikpisan Community Warri Island|-6430,4764
+Benji|-5285,-484
+Ugbori|-5176,2695
+Ekurede-itsekiri|-5654,2194
+Ekurede-Urhobo|-5893,1370
+Odi|-5850,-3073
+Pessu|-3151,4117
+Agbassa|-3101,3411
+G.R.A|-4144,3105
+Alders Town|-3059,3763
+Odion|-2462,3984
+Ereku|-2352,3745
+Ejeba|-4788,599
+Ugboroke|-3017,559
+Okere Community|-4002,2166
+Okere-Urhobo|-3179,1944
+Ajamimogha|-4612,1969
+Ekpan|-4486,-1841
+Ekpan|-3401,-2314
+Ovwian|998,4266
+Ovwian|734,5097
+Iyara|-2089,4116
+Edukugho|-1656,4458
+Merogun|-1323,3828
+Ogedegbe|-2252,3649
+Ugborikoko|-1790,961
+Igbudu|-896,2266
+Enerhe|776,1302
+Ekete|2485,4354
+Ugbori Community|-5298,2867
+G.R.A|-4494,3203
+Ekurede Itsekiri Community|-5743,2205
+Ajamimogha Community|-4890,1986
+Ekurede-Urhobo|-6251,1425
+Pessu|-3045,4507
+Iyara|-2120,4238
+Agbassa community|-3102,3428
+Okere Community|-4224,2879
+Alders Town|-3141,3723
+Odion Community|-2543,4041
+Ogedegbe Community|-1918,3669
+Ereku Community|-2327,3760
+Okere-Urhobo|-3247,1448
+Edukugho Community|-1756,4374
+merogun Community|-1354,4159
+##
+Central Hospital Warri|-5131,3075|hospital
+Olu Palace Field, Ugbori|-5119,2227|pitch
+Ecobank Main Market Branch, Warri|-3850,3606|bank
+Igbo Market|-3441,3391|marketplace
+Pessu Market|-2866,4677|marketplace
+San San Market|-3750,3595|marketplace
+Dore Numa Market|-3898,3586|marketplace
+Ogbe-ijaw Market Warri|-3825,3725|marketplace
+Daudu Police Station|-3016,4102|police
+61 Airport Road|-4398,1533|department_store
+43 Airport Road|-4063,1183|?
+Olu Of Warri Palace|-4957,2074|?
+69 Airport Road|-2572,363|company
+Palace School|-2470,1028|school
+3 Evivie Close, Airport Road|-2653,463|?
+83 Airport Road|-2634,420|?
+99 Airport Road|-2943,512|company
+93 Airport Road|-2755,450|?
+89 Airport Road|-2713,441|?
+124 Airport Road|-2937,424|company
+54 Airport Road|-2876,487|?
+136 Airport Road, Coleman Wires and Cables|-3079,473|company
+87 Airport Road|-2692,441|?
+4 Fred Oyubu Close, Airport Road|-2724,519|?
+91 Airport Road|-2733,443|?
+101 Airport Road|-3164,556|?
+144 Airport Road|-3186,499|?
+64 Airport Road|-3465,646|company
+Messiah African Church Cathedral|-3957,1692|place_of_worship
+Lee Oasis Supermarket|-3311,1847|supermarket
+De Rock Shopping Mall|-2513,-2156|variety_store
+Igbudu|-896,2266|village
+Enerhe|776,1302|village
+Delta Palace Hotel|-2026,496|hotel
+Ugborikoko Market|-1924,476|supermarket
+TM PALACE Hotel|-739,-49|hotel
+Naomi Shopping Mall|-181,-205|department_store
+31 Airport Road|-515,-182|?
+Tivo Supermarket|-1553,381|supermarket
+Our Lady's Shopping Mall|-1847,520|department_store
+30 Airport Road Ugborikoko|-1851,573|department_store
+108 Enerhen Road|69,-199|?
+112 Enerhen Road|53,-225|?
+10 Enerhen Road|38,-264|variety_store
+2 Enerhen Road|23,-234|variety_store
+43 Airport Road|-683,-139|?
+58 Airport Road|-726,-118|?
+66 Airport Road|-850,-60|?
+32 Airport Road|-413,-168|?
+68 Airport Road|-875,-40|?
+29 Airport Road|-489,-178|?
+62 Airport Road|-802,-91|?
+60 Airport Road|-764,-104|?
+41 Airport Road|-650,-148|?
+37 Airport Road|-623,-161|?
+40 Airport Road|-546,-173|?
+64 Airport Road|-828,-73|?
+70 Airport Road|-889,-30|?
+72 Airport Road|-858,-50|?
+Kidscomputer Academy|-1048,-89|school
+110 Enerhen Road|223,363|variety_store
+60 Enerhen Road|231,479|?
+68 Enerhen Road|219,442|variety_store
+48 Enerhen Road|163,252|?
+58 Enerhen Road|209,397|variety_store
+84 Enerhen Road|131,198|?
+103 Enerhen Road|192,260|variety_store
+56 Enerhen Road|202,365|?
+99 Enerhen Road|212,320|variety_store
+101 Enerhen Road|204,302|variety_store
+31 Airport Road|-1215,221|?
+25 Airport Road|-1138,191|?
+23 Airport Road|-1102,212|variety_store
+19 Airport Road|-1047,157|?
+13 Airport Road|-969,97|?
+10 Airport Road|-902,38|?
+Old Airport|-1262,333|company
+27 Airport Road|-1166,200|?
+29 Airport Road|-1185,209|?
+17 Airport Road|-987,119|?
+1 Water Resources Road|-385,583|variety_store
+11 Water Resources Road|-590,588|?
+17 Water Resources Road|-685,599|?
+33 Water Resources Road|-931,597|variety_store
+13 Water Resources Road|-637,593|variety_store
+31 Water Resources Road|-954,628|?
+27 Water Resources Road|-885,622|?
+29 Water Resources Road|-926,623|?
+19 Water Resources Road|-718,595|?
+37 Water Resources Road|-1007,627|?
+15 Water Resources Road|-663,595|?
+22 Water Resources Road|-777,572|?
+21 Water Resources Road|-782,600|?
+24a Water Resources Road|-836,548|variety_store
+49 Water Resources Road|-1255,534|?
+38 Water Resources Road|-1043,589|variety_store
+54 Water Resources Road|-1252,503|?
+44 Water Resources Road|-1122,559|?
+40 Water Resources Road|-1083,574|?
+14 Water Resources Road|-646,560|?
+49 Water Resources Road|-1147,571|?
+10 Water Resources Road|-606,558|?
+43 Water Resources Road|-1101,591|?
+16 Water Resources Road|-672,561|?
+23 Water Resources Road|-819,606|?
+39 Water Resources Road|-1062,611|?
+42 Water Resources Road|-1105,565|?
+51 Water Resources Road|-1263,525|?
+48 Water Resources Road|-1190,531|?
+41 Water Resources Road|-1090,601|?
+12 Water Resources Road|-628,559|?
+53 Water Resources Road|-1282,517|?
+45 Water Resources Road|-1226,540|?
+47 Water Resources Road|-1130,578|?
+56 Water Resources Road|-1266,494|?
+61 Airport Road|-1138,146|?
+82 Airport Road|-1351,251|?
+41 Airport Road|-1497,387|?
+86a Airport Road|-1402,284|?
+94 Airport Road|-1787,544|variety_store
+39 Airport Road|-1457,359|?
+78 Airport Road|-1178,155|?
+84 Airport Road|-1377,265|?
+80 Airport Road|-1285,212|?
+Enerhen Motel|-266,2032|motel
+Robinson Plaza Warri|-2221,2173|variety_store
+Winnies Ultra Mall|-2049,-2097|variety_store
+Jakpa Small Market|-588,-1623|supermarket
+El-Vanna Supermarket|-1999,-2115|supermarket
+Ovie of Uvwie Palace|-1042,-1867|?
+62 PTI Road|970,-1171|variety_store
+Shoprite Delta Mall|250,-2793|mall
+105 DSC Expressway|1739,5484|variety_store
+PTI Conference Center|1719,-3271|government
+PTI|1638,-2603|college
+Robinson Gbagi Plaza|2236,-3002|variety_store
+215 PTI Road|1633,-2201|variety_store
+Petroleum Training Institute (PTI)|1873,-3199|college
+Central Hospital Warri|-5120,3022|hospital
+Olu Of Warri Palace|-4977,2176|yes
+Olu Palace field|-5122,2233|pitch
+Warri Refinery|-6989,-2188|industrial
+Warri Township Stadium|-2705,3763|pitch
+Sacred Heart Cathedral|-3568,3523|place_of_worship
+Warri City Stadium|-2700,3772|stadium
+Sacred Heart Cathedral, Okere, Warri|-3554,3560|religious
+Warri Main Market|-3903,3597|marketplace
+MCCIVER Market|-3692,3787|marketplace
+SAND SAND Market|-3755,3577|marketplace
+Igbudu Market|-2153,2891|marketplace
+Igbo Market|-3444,3413|marketplace
+A Division Police Station Warri|-4925,2959|police
+Ogbe-Ijaw Market|-3796,3697|marketplace
+Nana Model College, Warri|-4572,2699|college
+Market|577,-882|marketplace
+Urhobo Model College|-184,1424|school
+7 Water Resources Road|-505,593|yes
+5 Water Resources Road|-463,592|yes
+3 Water Resources Road|-447,595|yes
+1a Water Resources Road|-427,583|yes
+2 Water Resources Road|-472,553|yes
+8 Water Resources Road|-579,553|yes
+6 Water Resources Road|-561,525|yes
+4 Water Resources Road|-517,563|yes
+9 Water Resources Road|-551,591|yes
+9 Airport Road|-928,56|yes
+5 Enerhen Road|83,-164|yes
+7 Enerhen Road|89,-126|yes
+4 Airport Road|-705,-83|yes
+Shoprite Delta Mall|317,-2778|retail
+1 Robinson Lane|-922,-1494|yes
+2 Robinson Lane|-947,-1520|yes
+3 Robinson Lane|-944,-1449|yes
+5 Robinson Lane|-954,-1424|yes
+7 Robinson Lane|-962,-1415|yes
+9 Robinson Lane|-972,-1403|yes
+8 Robinson Lane|-1003,-1415|yes
+1 Refinery Road|188,-2587|yes
+Km 3 Refinery Road|-2046,-2559|yes
