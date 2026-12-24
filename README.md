@@ -27,7 +27,7 @@ Roads, side streets, rivers, building footprints and business names are real, fr
 
 ## Pages and online play
 
-`index.html` is the front page (The Warri We Want); `play.html` is the game. `src/vector.js` gives the flat vector look, `src/inside.js` builds rooms, `src/econ.js` holds buildings, prices and doors, `src/flat.js` is the flat view, `src/net.js` is chat, other players and suggestions.
+`index.html` is the front page (The Warri We Want); `play.html` is the game. `src/real.js` holds the realistic surfaces, cloth, skin, grass and final picture, `tools/bake_textures.py` makes the textures in `public/tx`, `src/inside.js` builds rooms, `src/econ.js` holds buildings, prices and doors, `src/flat.js` is the flat view, `src/net.js` is chat, other players and suggestions.
 
 `api/index.js` is the online service (Vercel function + Neon Postgres). It creates its own tables on first use. Environment variables:
 

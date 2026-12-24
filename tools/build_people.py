@@ -127,7 +127,7 @@ def lap(n,t):
 def region(name):
     m=R[name][VI]; t=tri[m[tri].all(1)]; return t
 OUT={}
-cloth={'tee':(14,.012),'long':(16,.013),'tuck':(16,.010),'trouser':(18,.012),'short':(16,.014),'foot':(8,.007),'scalp':(3,.0)}
+cloth={'tee':(14,.014),'long':(16,.013),'tuck':(16,.010),'trouser':(18,.012),'short':(16,.014),'foot':(8,.007),'scalp':(3,.0)}
 def border(t):
     e=np.sort(np.r_[t[:,[0,1]],t[:,[1,2]],t[:,[2,0]]],1); u,c=np.unique(e,axis=0,return_counts=True); return np.unique(u[c==1])
 for name in ['head','arm','hand','shank','foot','tee','long','tuck','trouser','short','scalp']:
@@ -153,8 +153,8 @@ for name in ['head','arm','hand','shank','foot','tee','long','tuck','trouser','s
             for k in range(4): push=np.maximum(push,LP@push)
             for k in range(4): push=.5*push+.5*(LP@push)
             if name in('tee','long'):
-                o=o+np.clip((JN[n][1][1]+.05-q[:,1])/.2,0,1)*.012*(W17[ov][:,[5,6,7,8,9,10]].sum(1)<.4)
-                if name=='tee': o=o+np.clip((ua[ov]-.15)/.45,0,1)*.014*isarm[ov]
+                o=o+np.clip((JN[n][1][1]+.05-q[:,1])/.2,0,1)*.02*(W17[ov][:,[5,6,7,8,9,10]].sum(1)<.4)
+                if name=='tee': o=o+np.clip((ua[ov]-.15)/.45,0,1)*.02*isarm[ov]
                 else: o=o+np.clip((fa[ov])/.9,0,1)*.004*isarm[ov]
             if name in('trouser','short'): o=o-np.clip((q[:,1]-(JN[n][0][1]-.05))/.05,0,1)*.012
             if name=='trouser': o=o+np.clip((JN[n][12][1]+.1-q[:,1])/.45,0,1)*.012
@@ -186,7 +186,7 @@ for name in ['head','arm','hand','shank','foot','tee','long','tuck','trouser','s
             ii=np.array([a for a,_ in pk]); uv=np.r_[uv,uv[ii]+np.array([[b,0] for _,b in pk])]; w=np.r_[w,w[ii]]; ov=np.r_[ov,ov[ii]]
             for n in POS: pos[n]=np.r_[pos[n],pos[n][ii]]; nor[n]=np.r_[nor[n],nor[n][ii]]
     OUT[name]=dict(t=t2,pos=pos,nor=nor,uv=uv,w=w,ov=ov)
-BUD={'hi':{'head':3600,'arm':2200,'hand':1700,'shank':500,'foot':700,'tee':1300,'long':1700,'tuck':1500,'trouser':1300,'short':900,'scalp':700},'lo':{'head':1000,'arm':640,'hand':460,'shank':160,'foot':200,'tee':420,'long':560,'tuck':480,'trouser':420,'short':300,'scalp':200}}
+BUD={'x':{'head':7600,'arm':3600,'hand':2800,'shank':900,'foot':700,'tee':3600,'long':4200,'tuck':3800,'trouser':3600,'short':2400,'scalp':1200},'hi':{'head':3600,'arm':2200,'hand':1700,'shank':500,'foot':700,'tee':1300,'long':1700,'tuck':1500,'trouser':1300,'short':900,'scalp':700},'lo':{'head':1000,'arm':640,'hand':460,'shank':160,'foot':200,'tee':420,'long':560,'tuck':480,'trouser':420,'short':300,'scalp':200}}
 jobs=[];ks=[]
 for L in BUD:
     for n,o in OUT.items():
@@ -194,7 +194,7 @@ for L in BUD:
         if n=='head': # spend triangles on the face
             face=(hu[o['ov']]>0)&(hu[o['ov']]<.8)&(P0[o['ov'],2]>P0[bv][:,2].mean()+.04); 
         a=np.c_[o['nor'][REF],o['uv']]; wt=[.35,.35,.35,.6 if n in('head','arm','hand') else .05,.6 if n in('head','arm','hand') else .05]
-        jobs.append(dict(p=q.ravel().tolist(),a=a.ravel().tolist(),an=5,w=wt,i=o['t'].ravel().tolist(),t=BUD[L][n]));ks.append((L,n))
+        jobs.append(dict(p=q.ravel().tolist(),a=a.ravel().tolist(),an=5,w=wt,i=o['t'].ravel().tolist(),t=BUD[L][n],lock=int(L!='lo' and n in cloth and n!='scalp')));ks.append((L,n))
 json.dump(jobs,open('jobs.json','w')); subprocess.check_call(['node','dec.mjs','jobs.json','res.json']); res=json.load(open('res.json'))
 blob=bytearray();meta={'bones':BONES,'bodies':{n:{'j':np.round(np.array(JN[n]),4).tolist(),'h':SPEC[n][1]} for n in POS},'pieces':{}}
 def put(a):
@@ -228,7 +228,7 @@ hdr=json.dumps(meta,separators=(',',':')).encode()
 while len(hdr)%4: hdr+=b' '
 open('people.bin','wb').write(np.uint32(len(hdr)).tobytes()+hdr+bytes(blob)); print('bytes',len(blob)+len(hdr),{n:meta['bodies'][n]['top'] for n in POS})
 # ---------- skin textures painted from 3D position
-S=1024
+S=2048
 def bake(ref,brow,beard,hair,lip,seed):
     rng=np.random.default_rng(seed); p=POS[ref][VI]; nn=NOR[ref][VI]; u=VT[TI]*S; u[:,1]=S-u[:,1]; pos=np.zeros((S,S,3));nrm=np.zeros((S,S,3));cov=np.zeros((S,S),bool);cav=np.zeros((S,S)); 
     LP=lap(len(V),VI[tri]); c=((LP@POS[ref]-POS[ref])*NOR[ref]).sum(1); c=(LP@(LP@c))[VI]; hw=W17[VI][:,4]; hand=W17[VI][:,[7,10]].sum(1); base=V[VI]; 
@@ -242,13 +242,15 @@ def bake(ref,brow,beard,hair,lip,seed):
         B=np.stack([w0,w1,w2],-1)[m]; yy,xx=np.where(m); yy+=y0;xx+=x0; pos[yy,xx]=B@p[t]; nrm[yy,xx]=B@nn[t]; cav[yy,xx]=B@c[t]; hdm[yy,xx]=B@hw[t]; ham[yy,xx]=B@hand[t]; palm[yy,xx]=B@bn[t]; cov[yy,xx]=True
     x_,y_,z_=pos[...,0],pos[...,1],pos[...,2]; b=meta['bodies'][ref]; ch,tp=b['chin'],b['top']; U=(y_-ch)/(tp-ch); zm=np.mean([POS[ref][i,2] for i in bv if W17[i,4]>.9]); Z=(z_-zm)/.1; hm=np.clip((hdm-.35)/.3,0,1)
     noise=lambda s: np.array(Image.fromarray((rng.random((S//s,S//s))*255).astype(np.uint8)).resize((S,S),Image.BICUBIC))/255.
-    n1,n2,n3=noise(2),noise(6),noise(40); col=np.ones((S,S,3))*(.93+.07*n3[...,None]); col*= (1-np.clip(cav*70,0,.45))[...,None]; col*=(.985+.03*(n1-.5))[...,None]
+    n1,n2,n3=noise(3),noise(10),noise(80); col=np.ones((S,S,3))*(.93+.07*n3[...,None]); col*= (1-np.clip(cav*70,0,.45))[...,None]; col*=(.985+.03*(n1-.5))[...,None]
+    n4=noise(24)[...,None]; col*=np.array([1,1,1])+(n4-.5)*np.array([.10,.07,.05]); col*=(.93+.14*noise(200))[...,None]
+    el=np.exp(-((y_-JN[ref][6][1])/.035)**2)*(np.abs(x_)>.2)+np.exp(-((y_-JN[ref][12][1])/.05)**2)*(np.abs(x_)<.25)*(hdm<.1); col*=(1-.16*np.clip(el,0,1)*(.6+.8*n1))[...,None]
     pm=np.clip(ham*1.2-.1,0,1)*np.clip(-palm*1.6-.1,0,1); col=col*(1-pm[...,None])+pm[...,None]*np.array([1.75,1.5,1.4])*col
     M=lambda f: np.array(Image.open(D+f'textures/mpfb_{f_}.jpg').convert('L').resize((S,S)))/255.
-    def M(n): return np.array(Image.open(D+f'textures/mpfb_{n}.jpg').convert('L').resize((S,S),Image.BICUBIC).filter(ImageFilter.GaussianBlur(1.5)))/255.
+    def M(n): return np.array(Image.open(D+f'textures/mpfb_{n}.jpg').convert('L').resize((S,S),Image.BICUBIC).filter(ImageFilter.GaussianBlur(S/680)))/255.
     nail=M('fingernails'); col=col*(1-.5*nail[...,None])+.5*nail[...,None]*np.array([1.7,1.45,1.4]); lp=M('lips'); col=col*(1-lp[...,None])+lp[...,None]*col*np.array(lip)
     ex,ey=abs(b['eyes'][1][0]),b['eyes'][1][1]; ax=np.abs(x_); front=(Z>.25)&(hdm>.6)
-    sock=np.exp(-(((ax-ex)/.02)**2+((y_-ey)/.012)**2))*front; col*=(1-.22*sock)[...,None]
+    sock=np.exp(-(((ax-ex)/.02)**2+((y_-ey)/.012)**2))*front; col*=(1-.24*sock)[...,None]; ck=np.exp(-(((ax-.043)/.02)**2+((y_-(ey-.034))/.017)**2))*front; ns=np.exp(-((ax/.013)**2+((y_-(ey-.03))/.02)**2))*front; fh=np.exp(-((ax/.05)**2+((y_-(ey+.055))/.022)**2))*front; col*=(1+np.clip(.13*ck+.12*ns+.08*fh,0,.2))[...,None]*np.array([1.02,1.,.985])
     # upper lash line
     tt=(ax-(ex-.018))/.052; by=ey+.0185+.0075*np.sin(np.clip(tt,0,1)*2.3)-.004*np.clip(tt-.7,0,1); th=(.0052 if brow=='m' else .0032)*(1-.65*np.clip(tt,0,1)); bm=np.clip(1.25-np.abs(y_-by)/th,0,1)*(tt>0)*(tt<1)*front*(.6+.5*n1); bm=np.clip(bm,0,1)*.9
     hair_l=np.interp(Z,[-1.2,-.7,-.35,-.1,.12,.3,.62,.85,1.2],[.2,.22,.32,.46,.54,.80,.885,.915,.92]) ; hmk=np.clip((U-hair_l)*38+.5,0,1)*hm*(.86+.14*n1) if hair else 0*U
@@ -258,6 +260,14 @@ def bake(ref,brow,beard,hair,lip,seed):
         line=np.interp(Z,[-.05,.05,.25,.5,.75,1.0],[.42,.44,.29,.185,.16,.165]); low=np.interp(Z,[0,.4,1],[.1,-.06,-.1]); br=np.clip((line-U)*30+.4,0,1)*np.clip((U-low)*22+.5,0,1)*np.clip((Z+.02)*14,0,1); ly=y_[lp>.6].mean() if (lp>.6).any() else ch+.05; must=np.exp(-((y_-(ly+.0165))/.0055)**2*1.3)*(ax<.031)*(Z>.6); br=np.maximum(br,must*1.0)*(1-np.clip(lp*1.6,0,1))*hm*(.62+.45*n1)*beard
     dark=np.array([.13,.11,.10])*1.0; 
     for m_ in (hmk,np.clip(br,0,1)*.93,bm): col=col*(1-m_[...,None])+dark*m_[...,None]
-    a=np.clip(col/1.75,0,1); a[~cov]=.55; im=Image.fromarray((np.power(a,1/2.2)*255).astype(np.uint8)); return im
+    a=np.clip(col/1.75,0,1); a[~cov]=.55; im=Image.fromarray((np.power(a,1/2.2)*255).astype(np.uint8)); FX.update(front=front,hd=hdm,ham=ham,lp=lp,nail=nail,cov=cov,ck=ck,ns=ns,fh=fh,cav=cav); return im
+FX={}
 os.makedirs('tex',exist_ok=True)
-bake('fit','m',1,True,[1.25,.86,.84],1).save('tex/skin_m1.jpg',quality=86); bake('man','m',0,True,[1.2,.82,.8],2).save('tex/skin_m2.jpg',quality=86); bake('lady','f',0,True,[1.5,.55,.6],3).save('tex/skin_f.jpg',quality=86)
+bake('fit','m',1,True,[1.06,.8,.78],1).save('tex/skin_m1.jpg',quality=86); bake('man','m',0,True,[1.05,.78,.76],2).save('tex/skin_m2.jpg',quality=86); bake('lady','f',0,True,[1.25,.62,.64],3).save('tex/skin_f.jpg',quality=86)
+
+# shared pores, creases and oiliness (R,G normal, B roughness)
+from scipy import ndimage as nd
+r=np.random.default_rng(5); N_=2048; g=lambda s: (lambda a:(a-a.mean())/a.std())(nd.gaussian_filter(r.normal(size=(N_,N_)),s,mode='wrap'))
+f=nd.gaussian_filter(FX['front'].astype(float),20); pores=np.clip(g(1.5)-.9,0,3); fine=g(1.2); cross=np.abs(g((1.2,5)))+np.abs(g((5,1.2))); hgt=-pores*(.5+.9*f)+fine*.18-cross*.28*(1-f*.6)+g(9)*.5; lips=nd.gaussian_filter(FX['lp'],2); hgt=hgt*(1-lips)+lips*(g((9,1.6))*.9); hgt*=(1-FX['nail'])
+dx=(np.roll(hgt,-1,1)-np.roll(hgt,1,1))*.22; dy=(np.roll(hgt,-1,0)-np.roll(hgt,1,0))*.22; l=1/np.sqrt(dx*dx+dy*dy+1); oil=nd.gaussian_filter(np.clip(FX['ck']+FX['ns']+FX['fh'],0,1),12); ro=np.clip(.62-.2*oil-.22*lips-.3*FX['nail']+.05*g(14)+.05*pores,.2,.95)
+Image.fromarray((np.clip(np.stack([-dx*l*.5+.5,-dy*l*.5+.5,ro],-1),0,1)*255).astype(np.uint8)).save('tex/skin_n.webp',quality=84,method=6)
