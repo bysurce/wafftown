@@ -23,7 +23,7 @@ export class Sky {
     });
     this.dome = new THREE.Mesh(new THREE.SphereGeometry(10, 32, 20), mat); this.dome.frustumCulled = false; this.dome.renderOrder = -10; scene.add(this.dome);
     this.sun = new THREE.DirectionalLight('#fff', 3); this.sun.castShadow = shadowSize > 0;
-    if (shadowSize) { this.sun.shadow.mapSize.set(shadowSize, shadowSize); const c = this.sun.shadow.camera; const E = this.E = shadowSize > 3000 ? 95 : shadowSize > 1800 ? 75 : 48; c.left = c.bottom = -E; c.right = c.top = E; c.near = 10; c.far = 420; this.sun.shadow.normalBias = .06; this.sun.shadow.bias = -.0004; }
+    if (shadowSize) { this.sun.shadow.mapSize.set(shadowSize, shadowSize); const c = this.sun.shadow.camera; const E = this.E = shadowSize > 3000 ? 80 : shadowSize > 1800 ? 75 : 48; c.left = c.bottom = -E; c.right = c.top = E; c.near = 10; c.far = 420; this.sun.shadow.normalBias = .06; this.sun.shadow.bias = -.0004; }
     this.hemi = new THREE.HemisphereLight('#bcd', '#6b5642', .6);
     scene.add(this.sun, this.sun.target, this.hemi); scene.fog = new THREE.FogExp2('#fff', .0031);
     this.pm = new THREE.PMREMGenerator(renderer); this.envScene = new THREE.Scene(); this.envDome = new THREE.Mesh(this.dome.geometry, mat); this.envDome.frustumCulled = false; this.envScene.add(this.envDome); this.envT = 99;

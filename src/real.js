@@ -89,12 +89,12 @@ export function foliage(m) { m.onBeforeCompile = s => { Object.assign(s.uniforms
 export const Grade = { uniforms: { tDiffuse: { value: null }, sun: { value: new THREE.Vector3(.5, .5, 0) }, t: { value: 0 }, asp: { value: 1 }, rays: { value: 1 } }, vertexShader: 'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: `varying vec2 u;uniform sampler2D tDiffuse;uniform vec3 sun;uniform float t,asp,rays;
   float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233))+t)*43758.5453);}
   void main(){vec3 c=texture2D(tDiffuse,u).rgb;
-  if(sun.z>.01&&rays>.5){vec2 d=(sun.xy-u)/26.;vec2 p=u+d*h(u)*.9;vec3 a=vec3(0.);float w=1.;for(int i=0;i<24;i++){vec3 q=texture2D(tDiffuse,clamp(p,0.,1.)).rgb;a+=q*smoothstep(.72,1.,dot(q,vec3(.333)))*w;w*=.955;p+=d;}c+=a/24.*sun.z*vec3(1.,.82,.58)*.55;}
+  if(sun.z>.01&&rays>.5){vec2 d=(sun.xy-u)/16.;vec2 p=u+d*h(u)*.9;vec3 a=vec3(0.);float w=1.;for(int i=0;i<14;i++){vec3 q=texture2D(tDiffuse,clamp(p,0.,1.)).rgb;a+=q*smoothstep(.72,1.,dot(q,vec3(.333)))*w;w*=.93;p+=d;}c+=a/14.*sun.z*vec3(1.,.82,.58)*.55;}
   float l=dot(c,vec3(.3,.59,.11));c=mix(vec3(l),c,1.1);c=mix(c*vec3(.93,.99,1.07),c*vec3(1.05,1.,.93),smoothstep(.12,.7,l));c=mix(c,c*c*(3.-2.*c),.32);vec2 q=(u-.5)*vec2(min(asp,1.6)/1.6,1.);c*=1.-dot(q,q)*.7;c+=(h(u*1.7)-.5)*.014;gl_FragColor=vec4(c,1.);}` };
 
 // ---------- grass you can walk through, only close to you
 export function initLawn(scene, Q, ok) {
-  const G = [0, 74, 118][Q], C = [0, .62, .5][Q]; if (!G) return { update() { } }; const P = [], N = [], K = [], I = [], r = (a, b) => a + Math.random() * (b - a);
+  const G = [0, 74, 100][Q], C = [0, .62, .5][Q]; if (!G) return { update() { } }; const P = [], N = [], K = [], I = [], r = (a, b) => a + Math.random() * (b - a);
   for (let b = 0; b < 7; b++) { const a = b * .9 + r(0, .6), x0 = r(-.14, .14), z0 = r(-.14, .14), H = r(.55, 1.05), ln = r(.12, .34), ca = Math.cos(a), sa = Math.sin(a), w = r(.011, .019), k = P.length / 3; for (let s = 0; s < 4; s++) { const t = s / 3, W = w * (1 - t * .92), o = ln * t * t; for (const e of [-1, 1]) { P.push(x0 + ca * o - sa * W * e, H * t, z0 + sa * o + ca * W * e); N.push(ca * .35, .94, sa * .35); K.push(t); } if (s < 3) { const i = k + s * 2; I.push(i, i + 1, i + 2, i + 1, i + 3, i + 2); } } }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3)); g.setAttribute('tk', new THREE.Float32BufferAttribute(K, 1)); g.setIndex(I);
   const m = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: .75, color: '#fff' }); m.onBeforeCompile = s => { Object.assign(s.uniforms, RU); s.vertexShader = 'attribute float tk;varying float vT;uniform float uT;\n' + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
