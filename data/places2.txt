@@ -1,0 +1,1117 @@
+o|Warri Port|-6659,3312
+m|Central Hospital Warri|-5131,3075
+s|Edgeba Estate School|-5213,844
+v|Elim Plaza|-6446,1695
+f|Kobay Filling Station, Warri|-6442,1820
+v|Lilly's Place|-6413,1857
+s|Eagles Height International School|-5245,1808
+w|God's Grace Ministry|-6855,1976
+|Olu Palace Field, Ugbori|-5119,2227
+s|Federal Government College Warri|-6294,1729
+s|Ogiame Primary School Warri|-5489,2524
+h|Bridgeview Hotel|-6823,1587
+h|The Bridgeview Hotel by Paulet Hotel|-6875,1558
+w|Holy Cross Catholic Church Ugbuwangue|-6980,1656
+h|E J Hotels|-6848,1855
+s|Love Baptist Church Ugbuwangue|-6928,2062
+w|Church of God Mission Ugbuwangue|-6989,2082
+h|Samcofa Hotel|-5443,1928
+o|barbers shop|-5145,-2029
+f|NNPC Filling Station|-5839,-2605
+f|Chi Tim Filling Station|-5855,-2570
+w|Ascension Catholic Church|-5743,-2643
+b|Diamond Bank|-6197,-2296
+f|NELMIC Filling Station|-5088,-2608
+f|Jebale Pet. and Gas Filling Station|-6316,-2834
+w|RCCG|-6240,-2840
+h|MC-Yenis Hotel|-6240,-2938
+w|RCCG|-5868,-2721
+h|Cyprain Hotel and Sutes|-5396,-2756
+h|Lamiel Hotel and Suites|-5546,-2728
+o|Eco Gemini Foods|-5858,-2559
+|mcciver roundabout|-3306,3857
+o|NNS Delta, Umalokun|-4395,3514
+f|Admuscon Filling Station|-2722,2884
+p|A Division|-4930,2969
+w|Immaculate Heart Sisters Convent, Okere |-3592,3557
+s|Ojojo Primary School, Warri|-3647,3528
+b|Ecobank Main Market Branch, Warri|-3850,3606
+k|Igbo Market|-3441,3391
+|Warri Cemetery|-2384,3349
+p|Federal High Court Warri|-4849,3002
+o|DESOPADEC HEAD OFFICE WARRI|-4272,3340
+b|Union Bank of Nigeria|-4327,3347
+b|Wema Bank - Warri|-2694,3267
+s|Alders Town Primary School Warri|-2981,3834
+k|Pessu Market|-2866,4677
+k|Mcciver Mrket|-3642,3813
+k|San San Market|-3750,3595
+k|Dore Numa Market|-3898,3586
+k|Ogbe-ijaw Market Warri|-3825,3725
+h|Peemos Hotel Warri|-4164,3305
+o|Warri South LGA Office|-4616,3313
+w|Kingdom Hall of Jehovah Witness|-2655,4411
+p|Daudu Police Station|-3016,4102
+o|Warri South Local Government Pessu|-3015,4061
+w|Daudu Mosque|-2716,4055
+w|EPISCOPAL CHURCH OF CHERUBIM & SERAPHIM,|-2800,4159
+r|AJ Fast Food|-3804,905
+r|Chicken Replubic|-3784,895
+f|Total Filling Station|-4453,1552
+f|Senior Staff Cop Filling Station|-4112,143
+f|Martrix Filling Station|-4340,1455
+o|Liquidian Spirit and Wine|-3377,622
+o|SG Jones Nig Ltd|-3401,626
+s|State School of Nursing|-4224,1203
+s|College of Education|-4109,433
+b|Diamond Bank|-4408,1623
+b|United Bank of Africa|-4453,1642
+o|Infant Jesus House Bensube|-4441,1654
+f|PEMOK Night. Ltd|-4027,1142
+f|New Bridge Light Petroleum|-3977,1085
+v|St. Joseph House|-4428,1668
+v|KFT Place|-3821,280
+s|Ugboroke Primary School|-3872,134
+v|Oga Plaza|-4045,1161
+r|Fantaza|-3911,1024
+o|Class Motors|-4078,1198
+o|Samsung|-3817,911
+h|Seko Hotels|-3873,973
+|Olu Of Warri Palace|-4957,2074
+h|Princess Esilokun Guest House|-4855,2044
+w|Jehovah's Witnesses|-3815,2602
+s|Madonna Model School|-4698,268
+h|Pace Setter Hotel|-4597,276
+w|TLTC|-4602,442
+s|Great Grace|-4742,251
+o|Jabhill Interiors|-2382,461
+h|Hotel Charles David Lot|-2578,451
+w|Chosen Divine Mission|-2573,660
+s|Souls Harvester Schools|-2424,730
+s|Royal Springfield Intl. School|-2339,667
+w|Jesus Dominion Mission|-2486,503
+o|Nigerian Breweries Demand Center|-2539,355
+w|Christ Chosen Church God|-2302,678
+w|RCCG|-2569,511
+w|Christ Apostolic Church|-2533,656
+w|Pinnacle Gospel Outreach Mission|-2342,770
+w|El-Shaddai Gospel Liberation Ministry|-2511,762
+s|Izisco Obos|-2448,996
+w|RCCG|-2328,1025
+f|Amefua Investment Filling Station|-2437,1090
+w|Arrow of Redemption Ministry|-2450,887
+s|Best Foundation Nur and Pri School|-2498,946
+w|Tabitha Prayer Ministry|-2468,935
+s|Palace School|-2469,1028
+w|The Glory of God has Come Min|-2576,892
+w|Christ the Healer Church of God|-2900,608
+w|Heros of Faith Ministry|-2667,707
+w|Celestial Church of Christ|-2967,636
+w|Adonai Pentecostal Church|-3104,618
+s|Izisco Obos Institute of Maritime Studie|-2581,778
+w|Divine Dominion Prayer Ministry|-2405,864
+w|Local Christain Assembly|-2596,751
+w|RICC|-2360,879
+s|Future Glory School|-2935,721
+w|Pentecostal Church of God|-2321,904
+o|CTPC|-2625,372
+b|Amjuunique Microfinance Bank|-2656,375
+m|Rapha Specialist Children Clinic|-2663,429
+w|God Victorious Outreach Min|-2625,458
+w|Assemblies of God Church|-2816,960
+w|The Church of Christ|-2727,1185
+w|The Bridge Evening Light Church|-2659,1050
+m|Island Clinic|-2511,1126
+h|Bimos Hotel|-2849,526
+v|Jarman Plaza|-3121,537
+w|Covenant House of Priase|-2804,982
+w|Bible Cbristain Ministry|-2709,1033
+f|Pagson Motors Filling Station|-2805,407
+f|Asolyn Filling Station|-2986,527
+o|Multichoice Nigeria|-3222,495
+w|Divine Church of God|-2858,1203
+o|PDP Secretariat|-3056,466
+w|Gateway to Heaven Ministry|-2955,1012
+w|Triumphant Anglican Church|-2770,1079
+s|Sure Success Group of Schools|-2811,1015
+o|Caterpillar|-3197,572
+b|FCMB|-2824,467
+v|Dandani|-3012,452
+w|Jesus Band Gospel Outreach|-3025,850
+w|Christ Embassy St. Mary|-2776,455
+s|Winners Schools|-2902,805
+h|Thelma Hotel|-2852,942
+w|RCCG|-3000,875
+b|First Bank of Nigeria|-3230,583
+w|Prayer Changes Things Global Min|-2847,1088
+w|Kingdom Hall of Jehovah's Witnesses|-2795,874
+w|Passionate Jesus Christian Hall|-2884,972
+w|WLBC Teaching Center|-2845,1049
+w|Kingdom Hall of Jehovah's Witnesses|-3180,950
+w|RCCG|-3368,1494
+w|St. James Anglican Church|-2739,1769
+s|Godstime Nursery and Primary School|-3030,1022
+w|RCCG|-3122,1091
+h|Liberty Guest House|-3291,782
+w|Pillar of Christ Deliverance Ministry|-3183,1363
+w|Victory Light Revival Assembly Ministry|-2993,1765
+w|St. Thomas Anglican Church|-3153,1347
+v|Igbiki Shopping Plaza|-3507,679
+m|Solar Clinic|-3463,732
+h|Hill Views Hotel and Suites|-3376,843
+s|Peak Extra Moral Lesson|-3203,965
+w|RCCG|-3135,1189
+v|PS Plaza|-3069,1236
+o|Oriways Investment|-3054,1310
+w|Fountain Full of God's Love|-2924,1377
+w|Deeper Life Bible Church|-2999,1233
+w|El-Divine Solution Ministries|-2573,1810
+|Event Center|-3342,1517
+w|RCCG|-3571,1687
+w|The New Creature Evangelical Church|-2764,1755
+o|Kiten Kiddos|-3268,952
+s|Rolu Group of Schools|-3264,1384
+w|WLBC Teaching Center|-3323,1731
+w|RCCG|-2498,1823
+w|End Time Gospel Church|-2461,1848
+o|EG. Auto Service|-2482,2046
+w|Aghogho Baptist Church|-2297,1537
+w|Champion Revival Bible Ministry|-2324,1377
+s|Unity Life Nusary and Primary School|-2968,1125
+w|RCCG|-2883,1388
+h|Swedish Motel|-3271,1426
+w|Answer Assembly|-3689,1718
+h|Donpat Hotel|-2880,1793
+w|RCCG|-2911,1173
+w|The Anglican Adam Preaching Society|-3166,1763
+s|Iris School|-3467,981
+s|Montessori International School|-3531,682
+s|Brisco Schools|-3465,887
+w|St Mark Church|-3455,1169
+m|Cheers Medical and Diagontics Center|-3641,1291
+w|Christ Practitioner Church|-3619,1268
+w|Pacesetters Christain Assembly|-3531,831
+o|Ozma Nig Ltd|-3418,1143
+w|Christ Representative Mission|-3555,1207
+s|New Creation Baptist Nur and Pri School|-3483,947
+s|Compos Mentis Intl. School|-3486,843
+w|WLBC Teaching Center|-3614,1299
+h|Hotel Peggy|-3522,754
+v|Tobiz Villa|-3392,998
+v|NNPC Housing Multipurpose Coop Society|-3443,1091
+w|Our Lady Queen of Nigeria Catholic Churc|-3705,1292
+w|RCCG|-3779,1455
+s|Salvation Model Nursery and Primary Scho|-3919,1581
+h|Yins Hotel and Suites|-3872,1548
+s|Aunty Pat School|-3938,1599
+v|Jaak Plazay|-3951,1571
+o|Toksman|-3983,1603
+v|Idama Plaza|-4071,1738
+o|The J Innovation|-3354,608
+s|Roof Computer Academy|-3968,1588
+v|Divine House|-4132,1785
+w|Messiah African Church Cathedral|-3957,1692
+v|Valuation House|-3396,509
+s|Holy Family Schools|-3308,515
+w|Mission for Souls Church|-2385,1414
+s|Prevailing Word Group of Schools|-3302,1177
+w|Christ Adam Preaching Church|-3719,1543
+w|Word of Life Christian Assembly|-3809,1689
+h|Quality Inn|-3888,1742
+s|Kefe Academy|-2850,1552
+s|Ighogbadu Primary School|-2485,1469
+m|Eclochi Clinic|-2366,1467
+w|Tower of Grace Ministry|-2643,1389
+w|The Golden Life Ministry|-3736,1701
+w|Kingdom Hall of Jehovah's Witnesses|-3603,1516
+o|O'Secul Engineering|-3573,1752
+w|Shaman Divine Zion Ministry|-3330,1199
+w|Sanctuary of God's Love Mission|-3241,1220
+w|Achievers Gracehill Intl. Ministry|-3652,1499
+w|Flaming Fire Revival Ministry|-3011,1661
+w|Voice Prophetic Outreach Ministry|-2420,1342
+w|Peculiar House of God Ministry|-2567,1179
+w|The United Church of Christ Inc|-2557,1144
+w|Mountain of Prayer Bible Church|-2970,1446
+|Janet Social Club for Gentleman|-3626,1598
+w|Avenue Baptist Church|-3345,1830
+s|Bright Hope Schools|-3018,1465
+s|Alphameric Schools|-3153,1690
+s|Hillfield International Schools|-2956,1670
+o|Safer Welding Company|-3755,1544
+w|RCCG|-3665,1418
+w|RCCG|-3807,1545
+s|Flomatry Intl. Group of Schools|-3615,1327
+s|Eagle West School|-3656,1740
+w|MFM|-3080,1710
+w|Victory Revival Fasting and Prayer Minis|-3556,1352
+w|Shanni School|-2468,1562
+w|Christ Missionaries Crusaders Church|-2527,1442
+w|Divine Flow Intl. Church|-2506,1207
+w|The Rhema Faith Ministry|-2860,1469
+s|Genesis International School|-3221,1670
+w|The Christ Elected Faithful Church|-3374,1178
+w|God's Delight Gospel Assembly|-3606,1467
+m|Bioscreen Health Services Limited|-3707,1614
+h|Tracle Guest House|-3747,1643
+w|Pillar of Fire Gospel Mission|-3690,1528
+w|Amazing Love Christian Assembly|-3684,1465
+s|Messiah African Church Group of Schools|-3916,1710
+m|Vicah Clinic|-3132,1817
+s|St. Augustine Schools|-2584,1550
+s|Royal Exams Preparatory Class|-2608,1574
+w|RCCG|-2904,1622
+w|Deeper Life Bible Church|-3667,1514
+s|Avenue Baptist School|-3355,1756
+w|RCCG|-2769,1347
+h|Oasis Place|-3712,1777
+w|Royal Betterlife Christian Church|-2601,1423
+w|Jesus Family Interdenominational Ministr|-3206,1619
+w|Hallmark Intl. Christian Center|-3071,1491
+w|Joyous People Bible Church|-2408,1329
+s|Divine Victory School|-2676,1414
+s|Springwell School|-2585,1138
+w|Does Christian Center Inc|-2566,1555
+w|The Gospel Faith Mission Inrl.|-3078,1526
+w|Triumphant Family Christian Center|-2642,1687
+w|Christ Bedtime Acheiver Ministry|-2643,1938
+v|Lee Oasis Supermarket|-3311,1847
+s|Aunty Mercy Blessed School|-2511,1859
+w|Christ Apostolic Church|-3000,1849
+w|Royal Baptist Church|-2773,1602
+s|Magic Touch schools|-2654,1714
+w|RCCG|-3285,1548
+s|Royal Day Care|-2999,1810
+s|Ford|-3266,1550
+w|Reigners Grace and Mercy Embassy|-2566,1954
+s|Sure Success School|-3254,1895
+h|El-Havanah Hotel|-2738,1858
+w|Kingdom Hall of Jehovah's Witnesses|-2956,1857
+w|Church of God Mission|-2651,1885
+m|Sage Clinic|-3455,1597
+s|Doxaville School|-3501,1537
+w|New Life Bible Church|-3176,1911
+w|RCCG|-2951,1922
+|Royal Event Center|-3155,1915
+w|Deliverance Gospel Mission|-2826,1908
+w|News of Eternity Ministries Worldwide|-2898,1967
+h|Infinity Guesthouse|-2859,1939
+f|New Citizen Filling Station|-4054,-734
+w|Christ Crusaders Church of God|-4003,-634
+v|Valuation House|-3383,547
+f|Total Filling Station|-3787,1795
+s|State School Olodi Primary School|-2595,2146
+m|Romee Eye Clinic|-4492,1635
+b|Eagle Flight Micro Finance Bank|-5062,1950
+s|Nana College Warri|-4486,2692
+s|Dom Domingos College Warri|-4167,857
+s|Ikengbuwa Primary School|-4909,1981
+s|Hussey College Warri|-3472,2515
+h|Ohdmax Hotel|-2535,2616
+w|Cherubim and Seraphim Church|-2560,2573
+h|Moham Hotel|-2517,2540
+m|Numa Clinic and Maternity|-2606,2625
+w|Living Faith Church|-2552,2720
+s|Church of God Mission|-2742,2586
+h|Rickfield Hotel|-2403,2504
+h|PJ's Hotel and Suites|-2441,2573
+w|The Good Shepard Church|-2423,2296
+h|Kentlois Beach Resort and Hotel|-4972,2724
+w|RCCG|-2499,-1789
+w|JCM|-2471,-1785
+w|CFM|-2505,-1873
+w|RCCG|-2486,-1887
+f|Ovus Nig. Ltd|-4000,-2635
+o|Anaxy Motors|-3925,-2721
+p|NPF Ekpan|-4090,-2560
+h|Hotel De Great|-2444,-2191
+v|Otobo Plaza|-2465,-2108
+s|Brightfield Intl. Group of school|-2689,-1897
+f|Ascon Filling Station|-2536,-2148
+v|De Rock Shopping Mall|-2513,-2156
+s|Crestview School|-3956,-2719
+h|Mega Hilton Hotel|-3709,-2611
+o|Samsedi Electrical|-4136,-1717
+s|Ekpan Secondary School|-3726,-1883
+f|Agba Sol Night. Ltd|-2922,-2033
+b|First Bank of Nigeria|-4069,-2077
+|Eagle Class Event Center|-3957,-2695
+r|Sizzlers|-4130,-2613
+w|Grail Center|-2393,-2124
+h|Iye Suite|-4947,-2608
+o|Enek Plaza Electrical|-4138,-1732
+f|Cumono Ventures Filling Station|-3627,-1832
+h|Eliko Hotel|-4060,-2632
+f|Godstime Pet. Filling Station|-4043,-1811
+h|Canewood Hotel|-2818,-2074
+f|French Joga Nig. Ltd Filling Station|-4022,-2529
+v|Emetiego Plaza|-4104,-2625
+p|Ekpan District Customary Court|-4142,-1825
+f|FORMAS Filling Station|-2827,-2014
+f|Kobay Ventures Filling Station|-4162,-2608
+v|Lucy Plaza|-4078,-1954
+v|Divine Favour Plaza|-4035,-2471
+h|Edo Guest House|-5052,-2585
+s|Edulyn School|-2872,-2071
+v|POWA Plaza|-4065,-2501
+s|State School Okugbe Primary School|-4006,-1813
+h|Teebilos Hotel|-3218,-2384
+h|Winkem Hotel|-3971,-2850
+f|Joceco Filling Station|-4079,-2241
+w|MFM|-2476,-1500
+w|Kingdom Hall of Jehovah's Witness|-2448,-1430
+w|ZACBC|-2361,-1732
+r|Akemis Bush Bar|-2303,-1322
+w|FFMA|-2453,-1651
+w|FCA|-2558,-1667
+w|Assemblies of God Church|-2436,-1726
+s|God's Favour School|-2388,-1604
+w|ZABC|-2379,-1777
+w|RCCG|-2632,-1821
+w|UPBC|-2882,-1697
+w|TGCM|-2626,-1357
+w|RCCG|-3086,-1618
+w|St. Andrews Anglican Church|-2844,-1400
+w|ECWA|-2849,-1715
+w|RCCG|-2930,-1479
+w|RCCG|-2840,-1588
+w|St. John Vianney Catholic Church|-2759,-1769
+w|RCCG|-2592,-1236
+s|Spring Hill School|-2525,-1855
+o|Photo Asset|-3833,-1811
+h|Tikes Guest House|-2720,-2097
+w|Living Brooks|-3400,-1861
+w|Holy Trinity Anglican Church|-3325,-1715
+w|Bornwinners Charismatic Assembly|-2790,-1979
+o|MTN|-2446,-2122
+h|Manuex Cooperate Suites|-2428,-2121
+v|Territ Place|-3137,-1985
+w|Word of Life Bible Church|-3309,-1853
+r|Kom Chop|-2625,-2123
+w|RCCG|-2875,-1977
+f|Borosa Filling Station|-2321,-2153
+v|Grace and Favor Plaza|-2632,-2081
+s|Blessed Hope School|-3151,-1874
+w|The Church of Jesus Christ of Latter-day|-3353,-1886
+o|Aghwotu Group of Company|-2615,-2083
+w|Living Hope Covenant Church|-2969,-1964
+v|Victoria Plaza|-2759,-2085
+s|Edulyn College|-2788,-2081
+s|Seat of Wisdom Model School|-3275,-1898
+w|MFM|-3050,-1758
+w|GEWC|-2963,-1922
+w|Christain Evangelical Mission|-3381,-1791
+o|Pakej Oil and Gas|-3074,-1952
+b|Zenith Bank|-2793,-2014
+v|D$E Complex|-2970,-2028
+r|Fountains Food|-3142,-1947
+o|Children's World and Motherhood Shop|-3123,-1987
+f|CVC Filling Station|-4706,-2576
+h|Ekialo House|-2682,-1473
+h|De Lavid Hotel|-4698,-2609
+w|God's Kingdom Society|-1719,2867
+s|St. Paul's Nursery and Primary School, W|-1974,4183
+o|Globestar|-1444,3531
+f|Forte Oil|892,4622
+f|Matrix Filling Station|1453,5360
+f|Conoil Filling Station|1268,5148
+s|Pessu Primary School, Warri|-1878,3739
+s|Dore Numa College, Warri|-2034,4203
+s|Dore Numa College Warri|-2028,4231
+h|Silver Link Hotel|1471,4570
+o|plaza warri|-2038,2112
+o|Nath Barbing Shop|-1108,-787
+w|Mother of the Redeemer Catholic Church|12,-70
+f|St Luke Petroleum|-735,-79
+w|RCCG|-1678,-1009
+s|Uwhie Ladies Vanguard Primary School|-1658,-1019
+h|Delta Palace Hotel|-2026,496
+w|RCCG|-2058,645
+f|NNPC Filling Station|-314,-202
+s|Excel Montissori School|-558,-538
+s|Crystolite School|-514,-602
+v|Departmental Stores|-1945,518
+s|State School, Eyabugbe Primary School|-2027,449
+v|Ugborikoko Market|-1924,476
+b|First Bank of Nigeria|-91,-78
+o|Nissan Motors|-227,730
+b|United Bank of Africa|-232,675
+s|Our Lady High School|-165,-108
+f|Mobil Filling Station|-22,-216
+f|Forte Oil Filling Station|-74,-232
+o|Airtel|-251,657
+o|SCOA Motors|-230,706
+b|FCMB|-225,747
+h|TM PALACE Hotel|-738,-49
+s|St. Anthony Group of School|-2177,555
+b|Ecobank|-242,257
+f|FORMAS Filling Station|-344,559
+v|Legacy House|-2144,433
+f|Forte Oil|-1137,190
+m|Lakeland Specialist Clinic|-730,-138
+w|St. Anthony Catholic Church|-2186,498
+b|Access Bank|-315,550
+f|Kinmason Pet Filling Station|-1235,173
+r|Sizzler Fast Food|-1661,463
+b|Union Bank|-1021,58
+f|Ayenayeri Filling Station|-1616,435
+h|Hotel de Mark|61,-452
+f|Conoil|44,-418
+t|PMT|31,-389
+h|Kutz Guest House and Bushbar|-548,-634
+b|Stanbic IBTC Bank|-341,424
+w|WLBC|-998,-884
+f|Oando Filling Station|-31,-366
+b|Keystone Bank|-392,445
+b|Zenith Bank|-365,1199
+o|DHL Courier Service|-487,1475
+s|Classical Int. School|-2153,2615
+w|RCCG|-96,-472
+h|Evon Hotel Annex|-562,-249
+h|Umar Guest House|-446,-426
+w|MFM|-327,-720
+s|St. Philomena School|-357,-642
+v|Naomi Shopping Mall|-181,-205
+v|Jotra Interiors|-251,-209
+w|CAGM|-378,-315
+w|JHOM|-336,-705
+s|Perfect Kiddies|-521,-265
+m|Right way Clinic|-476,-359
+w|LGLC|-72,-1109
+t|AKTC|-12,-265
+t|Libra Motors|-15,-252
+v|Tivo Supermarket|-1553,381
+m|Pinnacle Ace Health Center|-772,-198
+s|Ochuks Academy|-2056,706
+p|NPF|-1712,-58
+v|GEM Stone Place|-1587,417
+v|Our Lady's Shopping Mall|-1847,521
+|Ugborikoko Community Town Hall|-1867,512
+t|GIGM|-8,-276
+o|TOKSMANN|-1824,530
+s|Mother of Redeemer Cat. Sec School|78,-336
+t|PCM|2,-313
+b|Skye Bank|-233,225
+h|Duben Guest House|-240,492
+v|Club Edge|-278,621
+o|Chrome|-109,583
+v|Sancta Shopping Plaza|-284,137
+w|Church of God Mission|3,-196
+v|EKOWA Mansion|-157,65
+o|JIM Travel Agency|-201,136
+s|Royal Heritage School|-227,191
+o|Mandillas Ent. Ltd|-310,390
+w|Foursquare Gospel Church|-101,452
+b|Diamond Bank|-329,528
+b|Keystone Bank|-363,372
+r|Homey Choice Restaurant|-321,230
+b|Union Bank|-103,-63
+b|Fidelity Bank|-288,354
+h|METRO|-221,434
+s|Alden Schools|-98,614
+b|Stanbic IBTC|-264,305
+h|Julnize Paradise Home|-176,639
+t|Multi Line|-342,323
+w|Assemblies of God Church|24,118
+h|Evon Hotel|-155,587
+s|Holy Martyrs of Uganda Seminary|152,-106
+o|Samsung|-340,504
+t|Safe Transport Line|-2,-303
+f|Walter Oil Service|-311,-786
+s|Glorious Excellence School|-830,-596
+w|Kingdom Hall of JW|-709,-581
+w|RCCG|-818,-601
+w|VOF|-910,-561
+w|First Baptist Church|609,-1049
+w|Deeper Life Bible Church|-673,-870
+w|RCCG|-1047,-933
+w|GKS|-630,-1034
+w|RCCG|-631,-839
+w|Amendways Baptist Church|-714,-1014
+s|Rhema Champion School|-733,-962
+w|Kingdom Hall of Jehovah's witness|-108,-717
+w|FCDC|-94,-615
+w|CAC|-218,-297
+w|RCCG|-270,-249
+h|Royal Anbees|-440,-262
+w|RCCG|-458,-232
+w|MRM|-421,-351
+s|Star of David Intl. School|-1170,-1001
+w|MFM|-1161,-947
+f|NELMIC Filling Station|-862,3
+w|GDMI|-685,188
+w|CAC|-1375,-1079
+w|RCCG|-1356,-957
+b|GTB|-885,22
+o|DIP SEA|-372,-193
+t|PMT|17,-356
+t|X-class Links|8,-338
+w|RCCG|-399,-514
+o|Wesco Engineering Limited|-357,541
+|Rufes Amusement Park|128,-52
+v|Oghene Shopping Plaza|-205,949
+w|RCCG|-20,-987
+m|JJC|260,-831
+s|Love Pat Academy|121,-926
+o|Glory Line Park|358,-925
+w|Corner Stone Christain Church|37,-952
+w|Christ Anglican Church|205,-709
+s|Esedo Primary School III|180,-699
+w|God's Grace Ministry|112,-594
+t|Aduvie Motors|64,-483
+f|A. A. Rano Filling Station|86,-544
+w|Ephrata World Evangelical Mission|-82,-573
+w|Deeper Life Bible Church|-196,-612
+w|Believers Ark of Yahweh|-165,-623
+w|RCCG|-242,-676
+m|Capitol Hill Clinic|-1998,509
+o|Shehu Usman Motors|-825,-28
+s|St. Luke's School|-1078,-174
+o|Pengassan House|-756,-176
+o|Overere Electronics Plaza|-785,-55
+h|The Mulberry Hotel|-970,-174
+o|Bajomo House|-988,32
+w|Spirit and Life Bible Church|-1010,-61
+s|Kidscomputer Academy|-1048,-89
+w|RCCG|-1007,9
+w|Glorified Generation|362,329
+w|RCCG|440,399
+o|Vincent Intl. Services|237,532
+h|Semos Hotel|347,644
+w|CICN|344,538
+w|United Evangelical Church|476,395
+w|Zoe Ministries|-25,214
+w|Christ Chosen Church of God|388,317
+s|Life Spring Model School|413,403
+f|Pato Ohis Filling Station|298,506
+r|Eaters Renaissance|323,662
+w|Deeper Life Bible Church|367,535
+o|A. G. H Trust Motors|103,127
+s|Nile Nus and Pri Montessori School|135,223
+s|Light Life Group of Schools|104,268
+m|Arkclinic|411,213
+w|Faith Victory Church|182,335
+h|Baileyz Hotel|79,-22
+s|Staford House Intl. College|131,32
+s|Staford House Nursery and Primary School|137,79
+w|JCM|73,179
+|St. Anne Orphanage|74,-51
+w|Christ Embassy|217,344
+w|Assemblies of God Church|-504,-964
+w|RCCG|-312,-954
+w|Mountain of Freedom Ministry|-290,-1026
+m|Loyola Medical Center|-260,-1067
+w|Emmanuel Anglican Church|-284,-1081
+w|Dominion Atmosphere Min|-237,-1107
+s|Graceville Nus and primary School|-388,-944
+s|Highhills|-671,-280
+w|Morning Star Christain Assembly|-642,-190
+s|Maranatta Schools|-1076,170
+o|Hi Tech Distributors|-663,-97
+v|FBI Complex|-1023,356
+o|Old Airport|-1262,333
+r|Kom Chop|-1022,146
+w|Kingdom Hall of Jehovah's Witness|-944,317
+r|GIDI-PEZ|-958,81
+o|Formula 1 Motors|-640,-108
+w|Unique Chapel|-482,671
+o|Wellspring|-534,303
+o|Falcon Bridge Fashion and Design|-481,414
+w|Anglican Church|-604,627
+h|Kamaro Memorial Hospital|-647,440
+w|Royal Destiny Ministry|-836,710
+w|Assemblies of God Church|-510,620
+w|Power Life Chapel|-774,681
+s|Brainville Intl. School|-980,637
+w|Spring Trust Ministry|-1115,707
+w|Kingdom Base Bible Church|-1547,1011
+s|Divine Grace Schools|-889,651
+w|Deeper Life Bible Church|-884,690
+w|Covenant House of Prayer Bible Church|-607,687
+w|TTCG|-674,527
+m|Wellspring Surgical Clinic|-531,352
+w|Pillar of Christ Chapel|-850,656
+w|Christ Apostolic Church|-1289,705
+w|RCCG|-453,494
+w|Divinemark of God Deliverance Mission|-1352,774
+s|Brianville Intl. School|-908,730
+w|CAPO|-907,518
+w|RCCG|-1386,930
+w|RCCG|-1195,551
+s|Children Foundation Nur and Pri School|-1139,549
+o|Auto Center|-1196,376
+w|Church of God Mission|-1139,496
+s|Eunandy Learning Center|-1229,512
+w|Catholic Church of Divine Mercy|-1154,537
+w|RCCG|-984,525
+w|New Destiny Church|-1304,510
+s|Mount Horeb Schools|-1211,525
+o|Tilcor Roof Makers|-1205,401
+w|CGGC|-649,-996
+s|Ascension Intl. School|-631,-1077
+w|Hosanna Christian Center|-364,-883
+w|RCCG|-561,-1035
+s|Glorious Kid Academy|-328,-937
+w|Deeper Life Bible Church|-1837,986
+w|Stone of Help Christian Church|-1746,1158
+s|Fortress Intl. School|-1898,1106
+w|Jubilee Christian Ministry|-1921,979
+w|Christ Apostolic Church|-2136,971
+w|RCCG|-1802,1014
+s|Peniel Mission School|-1783,1148
+w|Garden of Righteousness Ministry|-1673,1115
+o|African Fashion Housy|-1055,112
+w|Assemblies of God Church|-1886,984
+w|RCCG|-1628,1125
+w|Messiah Baptist Church|-1754,1026
+h|Siro Hotel|-2127,1038
+w|Pentecostal African Church|-1816,1025
+o|Cummins Generator|-1117,140
+s|White-Dove Group of Schools|-1712,1165
+w|Christ Embassy|-2026,577
+h|Okuemi Hotels|-1637,199
+w|Stream of Grace Ministry|-2161,722
+w|Redemption Covenant|-2118,618
+h|Crown Hotel|-2287,720
+s|Ejiro Schools|-2196,1028
+m|POHP Physiotherapy Clinic|-2279,1048
+w|RCCG|-2089,995
+w|Church of God Mission|-2033,1165
+w|RCCG|-2072,1143
+s|Twinkle Star School|-1858,1373
+w|Eckankah|-1823,1465
+w|Jesus Reign Gospel Mission|-2054,1268
+w|WLBC Teaching Center|-2039,1263
+w|Royal Heritage Assembly|-1942,1082
+o|Isoko Plant and Associates|-1326,230
+w|The Gathering of the Apostles|-1731,718
+w|Trinity Christian Pavilion|-1219,174
+w|RCCG|-1378,315
+o|Patonia Furniture|-1744,533
+o|DDPA Estate Office|-1444,304
+o|Damian Motors|-1342,290
+s|Dynamic Schools|-2216,946
+h|Ogodogbo Suites|-1702,693
+w|MFM|-2219,906
+w|Christ Faith Bible Ministry|-2200,944
+w|Church of God Mission|-1538,724
+w|SCM|-1566,683
+m|B. U Clinic|-2068,852
+s|Gloryland Academy|-2278,835
+s|Top Nursery and Primary School|-2209,973
+m|Mount Zion Faith Clinic|-2165,1048
+h|Paragon Suites and Hotel|-2193,1106
+w|Channel of Life Ministry|-2131,1346
+w|RCCG|-1857,866
+s|Zicla Intl. School|-1729,350
+v|The Lords Plaza|-1662,338
+w|Messiah Anglican Church|-1940,1323
+p|Uvwie Customary Court|-1677,249
+f|Bonosik Oil and Gas Filling Station|-2099,1272
+w|All Things are Possible Ministry|-2116,1396
+h|Okuemi Hotels|-1743,412
+r|NNPC Junior Staff Club|-1699,162
+s|Ericbrain Schools|-2132,1319
+w|Four Square Gospel Church|-1842,756
+s|Christ the Redeemer's Prime Seed High Sc|-1674,403
+w|RCCG|-2161,1080
+s|Christ the Redeemer's Primeseed Scho|-1807,360
+m|Dayspring Clinic|-1704,343
+w|Celestial Church of Christ|-1961,991
+w|Winner's Chapel|-2266,1339
+w|Kingdom Hall of Jehovah's Witnesses|-2275,1443
+f|Benjones Filling Station|-2292,1292
+w|RCCG|-2268,1285
+w|The African Church|815,-1092
+f|Foyal Filling Station|-690,2025
+f|Mobil|-795,2007
+h|Enerhen Motel|-266,2032
+f|Ovoh Filling Station|18,1928
+w|Spring of Faith Deliverance Mission|-1344,-873
+w|Spring Faith Deliverance Mission|-1296,-908
+v|Robinson Plaza Warri|-2221,2173
+|EGCDF|-985,146
+h|Compact Guest Home|-1547,796
+h|Casa De Pedro Hotel|-516,-2495
+m|Mudiaga Faith Clinic|-2056,-2067
+f|NNPC Filling Station|-1251,-1840
+f|Aribet Ventures Filling Station|-372,-2576
+v|Sherri Plaza|389,-2569
+f|Rank Oil and Gas Filing Station|509,-1832
+f|Wilmas Filling Station|-630,-2536
+f|AP Filling Station|388,-2540
+b|GTB|494,-2360
+b|Heritage Bank|425,-2406
+f|Total Filling Station|467,-2477
+o|FIRS|488,-2393
+f|TEA Filling Station|-1943,-2089
+o|Uwvie LGC|828,-2763
+o|Oyedor|-1949,-2048
+|Peniel Tourist Resort|-1929,-2083
+o|Thermocool Showroom|-341,-1327
+|Odjegba Recreational Hall|-465,-2550
+v|Agnes Plaza|-372,-1353
+f|Conoil Filling Station|868,-2990
+v|Futeb Plaza|447,-2635
+h|Dakpo Jones Hotel|522,-1891
+f|Awenode Filling Station|1396,-1583
+v|Manuel Place|-1701,-1913
+w|Winner's Chapel|-1504,-1720
+w|RCCG|-1608,-1387
+v|Goodnews Event Hall|-2035,-2134
+f|Tezinos Oil Filling Station|-1409,-1837
+v|Manuex Plaza|-215,-1248
+w|CCCG|-397,-1380
+w|Apostolic Church|-1690,-1349
+v|Winnies Ultra Mall|-2049,-2097
+v|NAPPMD|-541,-1485
+v|Almarence Business Plaza|-617,-1582
+v|Tonic Plaza|-610,-1626
+h|Montclair Suites|-1002,-1378
+w|GFFCA|-528,-1232
+w|RCCG|-523,-1257
+w|GCCl|-534,-1501
+r|Dulcet Restaurant|-564,-1534
+b|Eco Bank|-644,-1600
+s|Christ d King School|-687,-1429
+w|SSGC|-635,-1157
+f|St. Luke Pet. Ltd. Filling Station|-488,-1460
+w|RCCG|-688,-1387
+o|Motor Licensing Office|-671,-1681
+h|Spring Garden Hotel|-1077,-1456
+s|Enhance Academy|-1112,-1623
+h|Home Cottage Hotel|-1162,-1831
+o|Dream Suites Ltd|-1136,-1541
+w|Christ Embassy|-1168,-1417
+w|RCCG|-1262,-1430
+w|GCCA|-1371,-1621
+v|WILBEN|-1239,-1805
+h|Word of Faith School|-1128,-1778
+v|Jesus is Lord Plaza|-1399,-1737
+w|Jehovah's Witness|-1375,-1729
+w|MFM|-1543,-1495
+v|Owa Unik Plaza|-1532,-1862
+h|Hamilton Hotel|-1500,-2026
+v|Royalty House|-1490,-1806
+w|GPPM|-1477,-1941
+w|TPS|-1492,-1778
+s|Precious Seeds Academy|-975,-1744
+w|MMA|-874,-1686
+w|RCCG|-967,-1718
+s|Grace Fountain School|-870,-1707
+w|Assemblies of God Church|-724,-1586
+w|RCCG|-1078,-1307
+v|Rhami Plaza|-1040,-1760
+w|PFM|-1014,-1731
+h|Oru Standard Hotel|-830,-1750
+f|Jelicopet Nig. Ltd|-787,-1683
+w|GCIM|-1101,-1192
+w|Assemblies of God Church|-1932,-1552
+w|RCCG|-1792,-1901
+s|Desan School|-1834,-1326
+s|Great Treasure Gold High School|-1884,-1367
+w|CAC|-1902,-1605
+s|Fantasy Junior School|-1819,-1469
+w|TLJ|-1776,-1771
+v|Hi-Praise Plaza|-1650,-1899
+s|Cradlelight School|-2259,-1385
+w|Banner of Grace Baptist Church|-2100,-1555
+w|GOCLA|-2136,-1707
+w|Deeper Life Bible Church|-2264,-1862
+w|TFAM|-1913,-1821
+w|St. John's Anglican Church|-1717,-1496
+w|RCCG|-1676,-1427
+s|Pinnacle of Excellence School|-1796,-1575
+w|Catholic Church of Epiphany|-2060,-1313
+w|GPIGC|-2028,-1261
+w|SMC|-1736,-1683
+s|Kris-Elly Intl. School|-2051,-1539
+w|PPLCC|-2089,-1662
+w|RCCG|-2091,-1907
+w|CFBMI|-1874,-1812
+w|DAIM|-2096,-1254
+w|RCCG|-2268,-1582
+o|Benelta Cooking Gas|-1880,-1715
+w|RCCG|-2174,-1881
+w|WISPM|-2001,-1403
+s|Corona International School|-1577,-2056
+w|OLBT|-1872,-1653
+s|Standard High School|-2099,-2108
+s|Mirror of Justice School|-1978,-1269
+w|GRA|-306,-1715
+w|LRC|-285,-1817
+s|Picfleur Montessori and High School|-360,-2359
+w|Winners Baptist Church|-368,-1971
+w|SWGGA|-442,-1422
+w|RCCG|-433,-1773
+v|Paumar Plaza|-332,-1698
+v|Up Delta|-434,-1465
+s|Perpetual Nursery and Primary School|-428,-1558
+m|Onome Acapuncture and Medical Center|-481,-1545
+w|GFM|-523,-1615
+s|Luther Academy|-935,-2107
+s|Reigners Academy|-926,-2193
+s|Nobel Stride Schools|-801,-1845
+s|Unique Intl. School|-710,-2228
+m|Mount Sinai Clinic|-800,-2445
+w|RCCG|-835,-1897
+w|The Assembly of Yahweh|-1125,-2214
+v|Jakpa Small Market|-588,-1623
+w|CHC|-793,-1813
+w|WSBLM|-677,-1813
+w|RCCG|-770,-2058
+w|MFM|-945,-2001
+o|Uwessan Motors|-987,-1800
+s|Christ the King Schools|-863,-1928
+w|The Covenant Christian Pavilion|-1125,-2544
+w|RCCG|-826,-2154
+s|Aunty Gold's Christian Academy|-911,-2272
+v|Golden Gate Plaza|-873,-1769
+w|United Believers Mission|-542,-1928
+w|Church of Christ|-560,-1955
+w|FGA|-676,-1780
+w|Methodist Church of Nigeria|-445,-1865
+m|Lizmart Clinic|-552,-1965
+w|RCCG|-366,-2281
+s|Maryland Intl. School|-336,-2281
+w|RCCG|-599,-2306
+w|Assemblies of God Church|-658,-2110
+w|RCCG|-655,-2079
+w|WPGC|-335,-2064
+w|LGLCII|-400,-1964
+w|PKM|-629,-1868
+o|Lugin Automobile Technical Workshop|-908,-2393
+s|Rojoe Academy|-861,-2433
+o|Demabog|-911,-2529
+h|Recozee Hotel|-841,-2575
+h|Besta Hotel|-812,-2505
+o|Canaan Domain|-894,-2588
+s|Maxim Schools|-600,-1918
+w|MFM|-494,-2377
+h|Recozee Hotel|-817,-2422
+w|St. Joseph Chosen Church of God|-157,-1760
+w|RCCG|-213,-1700
+|Synergy Center|-1959,-2093
+v|El-Vanna Supermarket|-1999,-2115
+w|Voice of Liberty|-1828,-2068
+v|Ken Complex|-1905,-2031
+w|Royal House|-1790,-2100
+|Ovie of Uvwie Palace|-1042,-1867
+w|Cherubim and Seraphim|-1226,-2126
+w|Faith Victory Church Study Center|-738,-1460
+w|Christ Apostolic Church|-1137,-2102
+w|Kingdom Advance Mission|-1150,-1957
+w|Assemblies of God Church|-1218,-2089
+|Evuovo Social Center|-1113,-1814
+s|New Life School|-1156,-1969
+w|Kingdom Hall of Jehovah's Witness|-1076,-1862
+w|RCCG|-1069,-2013
+w|Victory Revival Church|-1935,-2357
+m|Grace Hill Medical Center|-1661,-2042
+w|Flock of Christ Mission|-1887,-2120
+w|Godhouse Mission|-2044,-2199
+w|OSCAI|-1212,-1985
+h|Mensal Hotel|-2013,-2222
+w|RCCG|-1954,-2289
+v|Ofose Building|-1634,-1941
+w|RCCG|-1244,-2054
+w|RCCG|-1570,-2144
+o|Office of Accountant General|-1569,-1912
+w|RCCG|-1407,-1922
+v|Benvoke House|-2112,-2166
+w|New Life Revival Gospel Mission|-1486,-1989
+w|Eternal Glory Gospel Mission|-1518,-2079
+w|Christ Kingdom Revival Ministry|-2005,-1870
+f|Manz Petrol Filling Station|-2195,-2147
+f|Chit-Lish Filling Station|-2278,-2216
+s|Maryland Group of Schools|-1939,-2566
+h|El-Havanah Hotel|-2161,-2142
+o|Caterpillar|-2012,-2574
+w|Healing Sunday|-2207,-2210
+o|Sunnok Furniture|-2093,-2574
+w|RCCG|-2131,-2124
+w|RCCG|-2001,-2494
+r|Tee and Tee Bar|-176,-1186
+w|RCCG|-207,-1880
+m|Trinity Specialist Clinic|-17,-1623
+o|Anyi-Consult Project Associate|-265,-2517
+v|MNS Plaza|409,-2277
+s|Blueville County Schools|-266,-1863
+w|RCCG|-17,-1604
+w|Glorious Gospel Salvation Ark of God Min|-214,-2005
+o|Fatola Motors|-150,-2590
+o|Okayogbane Motors|141,-2586
+h|Hotel De Merris|-257,-2578
+o|De Boss Auto|-159,-2240
+s|Glorious Kiddies School|101,-2190
+s|Riser Nursery and Primary School|265,-2293
+w|Christ Glorious Garden Ministry|58,-2137
+o|UIDC|-127,-2449
+o|Sa-Kay Motors|-227,-2585
+w|Kingdom Hall of Jehovah's Witness|-103,-2353
+w|RCCG|-165,-2275
+w|RCCG|322,-2329
+b|Ecobank|428,-2318
+w|Christ Anglican Church|332,-2370
+w|Goodnews Central Church Intl.|256,-2116
+o|Thermocool Showroom|467,-2176
+m|The Islamic Natural Medical Clinic|-17,-2348
+o|Aghogho Motors|-207,-2585
+h|Fenaga Hotel|-279,-2578
+s|Riser Playground|242,-2277
+s|Powell School|66,-2288
+b|Zenith Bank|438,-2277
+o|Uzor Const. And Furniture|-329,-2582
+o|Cussons|498,-2323
+w|Assemblies of God Church|368,-2150
+w|Christ Apostolic Church|-80,-1973
+w|The Word Performance Outreach Min|195,-2167
+w|Grace Baptist Church|376,-2196
+m|Dentoba Dental Clinic|194,-2538
+s|Chosenlight Academy|221,-2177
+h|Heartland Hotel|245,-2240
+s|Kamit Schools|-186,-2345
+w|Church of Transfiguration Anglican Churc|-387,-1898
+h|Henalik Hotel and Suites|-308,-2579
+b|Zenith Bank|1407,-1610
+t|Dominion Express Motors|1396,-1701
+w|Keystone Bank|556,-1513
+b|RCCG|548,-1552
+f|Livelong Filling Station|1407,-1605
+o|MTN|536,-1593
+t|Delta Park|550,-2933
+o|MTN|570,-1463
+w|RCCG|-121,-1243
+|Lajufav Nigeria Limited|-1692,-2592
+v|Shoprite Delta Mall|250,-2793
+o|Vivo Repair Center|1582,-2177
+w|CDHA|1752,5476
+f|Ogale Nig. Filling Station|1724,5495
+f|FE and S Filling Station|3697,4270
+v|Peter and Sons Plaza|3799,4253
+r|Fantaza Fast Food|3587,4342
+f|Choilee Filling Station|3608,4379
+v|Gemstone Ultramart|2328,5094
+f|Delta Gasoline Filling Station|3180,-2789
+b|UBA|1817,-2532
+s|PTI|1638,-2603
+r|Sizzlers|1796,-2487
+t|Sunny Eru Motors|1823,-2381
+v|Robinson Gbagi Plaza|2236,-3002
+t|Aghofure Motors|2042,-2732
+t|Aghofure Motors|2026,-2714
+|Uvwie Hall|1830,-2408
+f|Falcon Bay Oil Filling Station|2158,-3032
+f|Matrix Filling Station|1903,-2579
+h|LAKE SIDE HOTEL|3706,-2802
+m|Maternal and Child Care GH|-5111,3167
+m|College of Health Sciences|-5205,3109
+m|Accident and Emergency|-5158,3210
+m|Central Hospital Warri|-5118,3027
+s|Federal Government College Warri|-6353,1670
+w|Holy Family Catholic Church|-5635,506
+s|Edjeba Primary School|-5457,342
+|Word of Life Bible Church WARRI|-5127,1852
+w|Word of Life Bible Church|-5111,1850
+s|Cambridge International School|-5256,1663
+|Holy Messiah Church Ugbori Warri|-5385,2618
+|Olu Of Warri Palace|-4965,2180
+|Olu Palace field|-5114,2233
+|Yonwuren College Field|-6980,1892
+s|Ogiame Primary School|-5489,2518
+|Uvwie LGA|-4313,-625
+|Warri Township Stadium|-2698,3774
+w|Sacred Heart Cathedral|-3557,3534
+|Warri City Stadium|-2697,3768
+|Sacred Heart Cathedral, Okere, Warri|-3549,3561
+k|Warri Main Market|-3893,3591
+k|MCCIVER Market|-3661,3776
+k|SAND SAND Market|-3761,3573
+w|St. Andrew's Anglican Church|-3545,3138
+|St. Andrew's Anglican Church Warri|-3535,3157
+m|Children's Ward GH|-5030,3078
+k|Igbudu Market|-2204,2906
+|Immaculate Heart Convent|-3590,3561
+|NNPC Zonal Office|-4526,3312
+|Peemos Hotel|-4171,3321
+f|Conoil|-4148,3423
+b|First Bank Of Nigeria|-4048,3387
+s|Uwangue College Warri|-3849,3192
+s|Mogho Primary School|-3673,3107
+w|First Baptist Church Mission Road Branch|-3832,3038
+s|Institution of continuing education Warr|-3743,2978
+|Warri Cemetry|-2310,3353
+p|A Division Police Station Warri|-4934,2959
+b|Union Bank of Nigeria|-4325,3324
+b|Wema Bank - Warri|-2696,3288
+k|Ogbe-Ijaw Market|-3818,3700
+s|Ojojo Primary School|-3651,3524
+|school field|-3657,3522
+o|Warri South Local Government Council|-4603,3278
+w|Rainbow Christian Assembly|-2447,567
+w|Gospel Church of Christ|-2631,601
+w|Souls Harvester Ministry|-2419,678
+w|Fresh Fire Church|-2771,778
+w|The Rock Base|-2891,740
+w|RCCG|-3051,617
+w|The Church of Jesus Christ of Latter-day|-3058,568
+w|God's Grace Ministry|-3182,834
+o|Board of Internal Revenue|-4487,1453
+s|Delta Career College|-3613,601
+o|KIA Motors|-3521,581
+w|Blessed Tansi Catholic Church|-3549,503
+w|The Living Truth Church Inc|-3438,1785
+|Warri Prison|-3918,2648
+w|Life Church of God Ministry|-2484,1172
+w|Garden of Life Assembly|-2592,831
+m|Ugborikoko Primary Health Center|-2323,1150
+m|Galway Skane Hospital|-3427,1876
+m|Estate Specialist Hospital|-2785,1258
+m|Bryants Hospital|-2341,1956
+m|Avenue Specialist Hospital|-4171,1710
+|Nana College Field|-4449,2744
+|safari/the hive restaurant|-3909,1031
+w|Eternal Word Bible Church|-3304,1088
+|Omatseye Plaza|-2466,1058
+|Bishops Court|-3150,777
+w|Potter Saves Church|-3024,1164
+s|Nana Model College, Warri|-4521,2702
+|school ground|-4908,2000
+s|Hussey College Warri|-3508,2433
+|Hussey College Field|-3503,2465
+|school grass|-3586,2488
+|Domingos Court|-4229,743
+|Domingos School Field|-4198,881
+w|St. Paul's Catholic Church|-1935,4204
+|Ogedegbe Primary School, Iyara Community|-2100,4244
+|Dore Numa College Field, Warri|-2030,4233
+s|Essi College Warri|-1747,3885
+m|St. Melvin's Hospital|-1519,3930
+s|Ogedegbe Primary School, Warri|-2093,4243
+|Heliport Ugborikoko|-1394,634
+k|Market|631,-893
+w|Christ Embassy|-886,210
+w|Winners Chapel|-689,274
+o|Delta State Urban Water Board|-427,507
+m|Humanity Hospital|196,13
+s|Urhobo Model College|-179,1447
+m|GCMC|-705,137
+m|GCMC Annexe|-733,158
+h|Optimals Lounge and Hotels|-2001,-417
+|Beetasha(Delta Pikin)|-695,-855
+w|St. Steven Aglican Church|-815,-1281
+w|Holy Ghost Dominion Bible Church|-1647,-1781
+w|Praise Center|-1177,-1740
+s|Word of Faith Group of School|-1173,-1668
+w|Foursquare Gospel Church|-325,-1778
+s|St. Steven School|-829,-1222
+s|New Era Model School|-431,-1285
+s|Eloba International School|-1368,-1386
+w|Corpo Cristi Catholic Church|-257,-1175
+h|Hotel Excel|263,-2496
+m|Peerless Hospital|-1776,-2032
+m|Regal Hospital|-2137,-2194
+|Shoprite Delta Mall|280,-2807
+|Continental Olive Hall|-378,-2302
+|Children with Special Needs|-196,-2573
+w|RCCG|1789,5426
