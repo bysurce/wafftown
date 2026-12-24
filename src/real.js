@@ -3,9 +3,15 @@ import * as THREE from 'three';
 export const RU = { uN: { value: 0 }, uDay: { value: 1 }, uT: { value: 0 }, uWet: { value: .35 } };
 const T = {}; export const tx = n => T[n];
 const NAMES = { road: 'cn', plaster: 'cn', conc: 'cn', sand: 'cn', dirt: 'cn', grass: 'cn', tin: 'cn', pave: 'cn', tile: 'cn', wood: 'cn', cloth: 'n', f0: 'cnm', f1: 'cnm', f2: 'cnm', f3: 'cnm', shop: 'cne' };
+// Light copies first, so the town opens fast on slow internet; the sharp ones arrive while you play.
+const later = [], bmp = async (u, flip) => createImageBitmap(await (await fetch(u)).blob(), { imageOrientation: flip ? 'flipY' : 'none', colorSpaceConversion: 'none' });
+export async function lightTex(n, Q, { flip = true, srgb = true } = {}) {
+  const t = new THREE.Texture(await bmp(`/tx/s/${n}.webp`, flip)); t.flipY = false; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = Q ? 8 : 3; t.minFilter = THREE.LinearMipmapLinearFilter; if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; later.push([t, `/tx/${Q ? '' : 'm/'}${n}.webp`, flip]); return t;
+}
+export async function sharpen() { const go = async () => { for (let q; (q = later.shift());) { try { const im = await bmp(q[1], q[2]); q[0].dispose(); q[0].image = im; q[0].needsUpdate = true; } catch { } await new Promise(r => setTimeout(r, 120)); } }; await Promise.all([go(), go()]); }
+export const gz = async u => new Response((await fetch(u)).body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
 export async function loadSurfaces(Q, onProgress) {
-  const L = [], one = async (n, k) => { const b = await (await fetch(`/tx/${n}_${k}.webp`)).blob(), a = await createImageBitmap(b, { imageOrientation: 'flipY', colorSpaceConversion: 'none' }), w = Q ? a.width : a.width / 2, h = Q ? a.height : a.height / 2; let im = a; if (!Q) im = await createImageBitmap(a, { resizeWidth: w, resizeHeight: h, resizeQuality: 'medium' }); const t = new THREE.Texture(im); t.flipY = false; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = Q ? 8 : 3; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; if (k === 'c' || k === 'e') t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; T[n + '_' + k] = t; };
-  for (const [n, ks] of Object.entries(NAMES)) for (const k of ks) L.push(one(n, k)); let d = 0; for (const p of L) p.then(() => onProgress?.(++d / L.length)); await Promise.all(L);
+  const L = []; for (const k of 'cenm') for (const [n, ks] of Object.entries(NAMES)) if (ks.includes(k)) L.push(lightTex(n + '_' + k, Q, { srgb: k === 'c' || k === 'e' }).then(t => { T[n + '_' + k] = t; })); let d = 0; for (const p of L) p.then(() => onProgress?.(++d / L.length)); await Promise.all(L);
 }
 const NOISE = `float h21(vec2 p){p=fract(p*vec2(123.34,345.45));p+=dot(p,p+34.345);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}`;

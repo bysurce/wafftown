@@ -5,7 +5,7 @@ import { GTAOPass } from 'three/examples/jsm/postprocessing/GTAOPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
-import { loadSurfaces, Grade, initLawn, RU } from './real.js';
+import { loadSurfaces, sharpen, Grade, initLawn, RU } from './real.js';
 import { clamp, lerp, damp, angDiff, pick, rnd, naira, canvas, tex } from './util.js';
 import { Sky } from './sky.js';
 import * as TW from './town.js';
@@ -15,7 +15,7 @@ import { initInside } from './inside.js';
 import { initNet } from './net.js';
 import { initFlat } from './flat.js';
 import { initMap, route, GROUPS, paint } from './map.js';
-import { loadPeople, setDetail, makePerson, animate, outfit, makeGun, makeTool, reach } from './people.js';
+import { loadPeople, morePeople, setDetail, makePerson, animate, outfit, makeGun, makeTool, reach } from './people.js';
 import { makeVehicle, setCarDetail, SPEC, headMat } from './vehicles.js';
 import { initLife, ROLES, TOOLS, roleOutfit } from './life.js';
 import { reply as reply0, persona, opener, baseChips, BARK } from './dialogue.js';
@@ -41,7 +41,7 @@ let shN = 0, shS = null; const sunV = new THREE.Vector3(); function render(sc, c
 }
 function size() { const w = innerWidth, h = innerHeight; cam.aspect = w / h; cam.fov = w < h ? 74 : 62; cam.updateProjectionMatrix(); R.setPixelRatio(pr); R.setSize(w, h, false); if (comp) { comp.setPixelRatio(pr); comp.setSize(w, h); } } size(); addEventListener('resize', size);
 
-setDetail(Q > 1 ? 'hi' : 'lo'); setCarDetail(Q > 1); await loadPeople();
+setDetail(Q > 1 ? 'hi' : 'lo'); setCarDetail(Q > 1); await loadPeople(Q);
 // ---------- state
 const WEP = [{ n: 'Fists', dmg: 18, rate: .42, range: 2 }, { n: 'Pistol', dmg: 28, rate: .24, mag: 12, range: 90 }, { n: 'AK', dmg: 24, rate: .095, mag: 30, range: 140, auto: 1 }, { n: 'Cutlass', dmg: 42, rate: .55, range: 2.3, melee: 1 }, { n: 'Plank', dmg: 30, rate: .6, range: 2.5, melee: 1 }]; WEP[0].melee = 1; const gunOut = () => !WEP[S.wep].melee;
 const S = { heat: 0, cool: 0, job: null, way: null, on: false, name: '', menu: false, start: 0, get day() { return Math.max(1, today() - this.start + 1); } };
@@ -51,7 +51,7 @@ const peds = [], cars = [], input = {}, look = { yaw: 0, pitch: -.1 }; let T = 0
 const STAGE = [-91, -122]; const me = { x: STAGE[0], z: STAGE[1], y: 0, vy: 0, yaw: 0, hp: 100, arm: 0, sp: 0, car: null, p: makePerson(roleOutfit('everyday', false)) }; scene.add(me.p.root);
 const blobM = new THREE.InstancedMesh(new THREE.CircleGeometry(1, 20).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: tex(canvas(64, 64, g => { const q = g.createRadialGradient(32, 32, 4, 32, 32, 32); q.addColorStop(0, 'rgba(0,0,0,1)'); q.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = q; g.fillRect(0, 0, 64, 64); })), color: '#000', transparent: true, opacity: .5, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -6, polygonOffsetUnits: -6 }), 160); blobM.frustumCulled = false; blobM.userData.noAO = true; scene.add(blobM); const bO = new THREE.Object3D(); bO.rotation.order = 'YXZ';
 function blobs() { let n = 0; const put = (x, y, z, w, l, yaw) => { if (n > 159) return; bO.position.set(x, y + .03, z); bO.rotation.set(0, yaw, 0); bO.scale.set(w, 1, l); bO.updateMatrix(); blobM.setMatrixAt(n++, bO.matrix); }; if (!me.car) { const r = me.p.root.position; put(r.x, S.on ? Math.max(0, surf(me.x, me.z, me.y)) : 0, r.z, .42, .42, 0); } for (const p of peds) if (p.p.root.visible && !p.dead && p.st !== 'desk' && dist(p, me) < 60) put(p.x, groundY(p.x, p.z), p.z, .4, .4, 0); for (const c of cars) if (c.g.visible && dist(c, me) < 90) put(c.x, c.y || 0, c.z, c.S.W * .62, c.S.L * .56, c.yaw); blobM.count = n; blobM.instanceMatrix.needsUpdate = true; }
-const guns = [null, makeGun(1), makeGun(2), makeTool('cutlass'), makeTool('plank')]; guns.forEach(g => g && me.p.B.handR.add(g)); function dress(o) { const p = me.p; scene.remove(p.root); me.p = makePerson(o); guns.forEach(g => g && me.p.B.handR.add(g)); scene.add(me.p.root); me.p.root.position.copy(p.root.position); me.p.root.rotation.copy(p.root.rotation); }
+const guns = [null, makeGun(1), makeGun(2), makeTool('cutlass'), makeTool('plank')]; guns.forEach(g => g && me.p.B.handR.add(g)); function dress(o) { me.o = o; const p = me.p; const par = p.root.parent || scene, vis = p.root.visible; p.root.removeFromParent(); me.p = makePerson(o); guns.forEach(g => g && me.p.B.handR.add(g)); par.add(me.p.root); me.p.root.visible = vis; me.p.root.position.copy(p.root.position); me.p.root.rotation.copy(p.root.rotation); }
 
 // ---------- effects
 const puffT = tex(canvas(64, 64, g => { const q = g.createRadialGradient(32, 32, 0, 32, 32, 32); q.addColorStop(0, 'rgba(255,255,255,1)'); q.addColorStop(.4, 'rgba(255,255,255,.5)'); q.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = q; g.fillRect(0, 0, 64, 64); }));
@@ -300,4 +300,4 @@ const mus = () => { const n = au.songName(); $('#music').textContent = au.ownSon
 au.loadSong().then(mus); $('#music').onclick = async () => { if (au.ownSong()) { await au.clearSong(); mus(); } else $('#mfile').click(); };
 $('#mfile').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; if (!/^(audio|video\/mp4)/.test(f.type) && !/\.(mp3|m4a|ogg|wav|aac)$/i.test(f.name)) { $('#mname').textContent = 'That file no be music. Try MP3.'; return; } const ok = await au.setSong(f); mus(); if (!ok) $('#mname').textContent += ' (this visit only)'; };
 window.__wt = { addCar, get ins() { return ins; }, get econ() { return econ; }, get net() { return net; }, get flat() { return flat; }, view, here, doorNear, wmap, route, GROUPS, target, TW, world, resolve, R3: R, au, life, use, save, get talk() { return talkTo; }, get cl() { return tcam; }, nodes, surf, S, me, peds, cars, look, sky, step, draw, input, mouse, places, openTalk, send, near, startRun, useCar, R, cam, setStep, shoot };
-world.ready(STAGE[0], STAGE[1], 170); R.compileAsync(scene, cam).catch(() => { }).finally(() => { $('#play').disabled = false; showRole(); }); requestAnimationFrame(frame);
+world.ready(STAGE[0], STAGE[1], 170); R.compileAsync(scene, cam).catch(() => { }).finally(() => { $('#play').disabled = false; showRole(); morePeople().then(() => dress(me.o)).catch(() => { }); sharpen(); }); requestAnimationFrame(frame);

@@ -1,15 +1,13 @@
 import * as THREE from 'three';
-import { wear, skin } from './real.js';
+import { wear, skin, lightTex, gz } from './real.js';
 import { canvas, tex, rng, pick, lerp, clamp } from './util.js';
 // Anatomical bodies baked offline (tools/build_people.py) from the CC0 MakeHuman base mesh.
 // Each person is one skinned mesh: real skin, tailored cloth, and lofted hats, wrappers and beads.
-let BIN, META, LOD = 'hi'; export const setDetail = v => LOD = v;
-const skinTex = {};
-export async function loadPeople() {
-  const b = await (await fetch('./people.bin')).arrayBuffer(), n = new Uint32Array(b, 0, 1)[0]; META = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, n))); BIN = { b, o: 4 + n };
-  const L = new THREE.TextureLoader(); await Promise.all(['skin_m1', 'skin_m2', 'skin_f'].map(async k => { const t = await L.loadAsync(`./${k}.jpg`); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; skinTex[k] = t; }).concat(L.loadAsync('./tx/skin_n.webp').then(t => { t.flipY = false; t.anisotropy = 8; skinTex.n = t; })));
-}
-const arr = (T, off, n) => new T(BIN.b, BIN.o + off, n);
+let META, WANT = 'hi', LOD = 'lo'; export const setDetail = v => WANT = v; const PART = {}, best = w => (w === 'x' && PART.x ? 'x' : w !== 'lo' && PART.hi ? 'hi' : 'lo');
+const skinTex = {}, part = async l => { PART[l] = await gz(`./people_${l}.gzb`); };
+export async function loadPeople(Q) { await Promise.all([fetch('./people.json').then(r => r.json()).then(j => META = j), part('lo'), ...['m1', 'm2', 'f'].map(k => lightTex(`skin_${k}_c`, Q, { flip: false }).then(t => skinTex['skin_' + k] = t)), lightTex('skin_n', Q, { flip: false, srgb: false }).then(t => skinTex.n = t)]); }
+export const morePeople = async () => { await part('hi'); if (WANT !== 'lo') await part('x'); };
+const arr = (T, off, n, l) => new T(PART[l], off - META.at[l], n);
 const B_ = { hips: 0, spine: 1, chest: 2, neck: 3, head: 4, armR: 5, foreR: 6, handR: 7, armL: 8, foreL: 9, handL: 10, legR: 11, shinR: 12, footR: 13, legL: 14, shinL: 15, footL: 16 }, PAR = [-1, 0, 1, 2, 3, 2, 5, 6, 2, 8, 9, 0, 11, 12, 0, 14, 15];
 const HR = '#0d0a09';
 class Mix { // collects parts for one draw group
@@ -17,7 +15,7 @@ class Mix { // collects parts for one draw group
   get N() { return this.p.length / 3; }
   part(name, body, col, { gain = 1, off = 0, keep, uv, noise, kind } = {}) {
     kind ??= /tee|long|tuck/.test(name) ? 1 : /trouser|short/.test(name) ? 2 : name === 'scalp' && col === HR ? 3 : name === 'scalp' ? 1 : 0;
-    const m = META.pieces[(this.lod || LOD) + '/' + name], P = arr(Int16Array, m.p[body], m.n * 3), Q = arr(Int8Array, m.q[body], m.n * 3), U = arr(Float32Array, m.u, m.n * 2), I = arr(Uint16Array, m.i, m.k), X = arr(Uint8Array, m.b, m.n * 4), W = arr(Uint8Array, m.w, m.n * 4), k = this.N; this.col.set(col).multiplyScalar(gain); const ok = keep && new Uint8Array(m.n);
+    const l = LOD, m = META.pieces[l + '/' + name], P = arr(Int16Array, m.p[body], m.n * 3, l), Q = arr(Int8Array, m.q[body], m.n * 3, l), U = arr(Float32Array, m.u, m.n * 2, l), I = arr(Uint16Array, m.i, m.k, l), X = arr(Uint8Array, m.b, m.n * 4, l), W = arr(Uint8Array, m.w, m.n * 4, l), k = this.N; this.col.set(col).multiplyScalar(gain); const ok = keep && new Uint8Array(m.n);
     for (let i = 0; i < m.n; i++) { const x = P[i * 3] / 8000, y = P[i * 3 + 1] / 8000, z = P[i * 3 + 2] / 8000, a = Q[i * 3] / 127, b = Q[i * 3 + 1] / 127, c = Q[i * 3 + 2] / 127, o = off + (noise ? noise(x, y, z) : 0); this.p.push(x + a * o, y + b * o, z + c * o); this.n.push(a, b, c); this.mk.push(kind); this.c.push(this.col.r, this.col.g, this.col.b); uv ? this.u.push(...uv) : this.u.push(U[i * 2], U[i * 2 + 1]); let aw = 0; for (let j = 0; j < 4; j++) { this.si.push(X[i * 4 + j]); this.sw.push(W[i * 4 + j] / 255); const q = X[i * 4 + j]; if (q > 4 && q < 11) aw += W[i * 4 + j] / 255; } if (ok) ok[i] = keep(x, y, z, aw) ? 1 : 0; }
     for (let i = 0; i < m.k; i += 3) if (!ok || (ok[I[i]] && ok[I[i + 1]] && ok[I[i + 2]])) this.i.push(k + I[i], k + I[i + 1], k + I[i + 2]);
   }
@@ -47,10 +45,10 @@ function mats() {
   const ank = (a, b, c) => mk(g => { g.fillStyle = a; g.fillRect(0, 0, 256, 256); for (let y = 0; y < 5; y++) for (let x = 0; x < 5; x++) { const X = x * 54 + (y % 2) * 27, Y = y * 54 + 20; for (const [q, w] of [[b, 25], [c, 17], [a, 10], [b, 5]]) { g.fillStyle = q; g.beginPath(); g.arc(X, Y, w, 0, 7); g.fill(); } } });
   const stripe = (a, b) => mk(g => { for (let k = 0; k < 8; k++) { g.fillStyle = k % 2 ? a : b; g.fillRect(k * 32, 0, 32, 256); } });
   const maps = [mk(() => { }), ank('#d9481c', '#f7c531', '#12366e'), ank('#0f6b58', '#f2efe0', '#c7271f'), ank('#4a1c6e', '#f29ac0', '#f7d23c'), stripe('#1c4f9c', '#e9eef5'), stripe('#c1272d', '#f1e7d6')];
-  return patterns.mats = maps.map(map => wear(new THREE.MeshStandardMaterial({ map, vertexColors: true, roughness: .9, side: THREE.DoubleSide }), LOD === 'lo'));
+  return patterns.mats = maps.map(map => wear(new THREE.MeshStandardMaterial({ map, vertexColors: true, roughness: .9, side: THREE.DoubleSide }), WANT === 'lo'));
 }
 
-const skinM = {}; const skinMat = k => { if (skinM[k]) return skinM[k]; const m = skinM[k] = new THREE.MeshStandardMaterial({ map: skinTex[k], normalMap: skinTex.n, normalScale: new THREE.Vector2(.55, .55), vertexColors: true, roughness: 1 }); skin(m); return m; }; let plainM; const plain = () => plainM ||= wear(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .62, side: THREE.DoubleSide }), LOD === 'lo');
+const skinM = {}; const skinMat = k => { if (skinM[k]) return skinM[k]; const m = skinM[k] = new THREE.MeshStandardMaterial({ map: skinTex[k], normalMap: skinTex.n, normalScale: new THREE.Vector2(.55, .55), vertexColors: true, roughness: 1 }); skin(m); return m; }; let plainM; const plain = () => plainM ||= wear(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .62, side: THREE.DoubleSide }), WANT === 'lo');
 const SKIN = ['#7a4a30', '#8c5839', '#693f28', '#9a6644', '#5b3522'];
 const cache = new Map();
 export function outfit(o = {}, r = Math.random) {
@@ -58,7 +56,7 @@ export function outfit(o = {}, r = Math.random) {
   return { f, style, body: o.body ?? (f ? pick(['lady', 'lady', 'madam'], r) : elder ? 'elder' : pick(['fit', 'man', 'man', 'big'], r)), skin: o.skin ?? pick(SKIN, r), top: o.top ?? pick(['#ece6d8', '#232a36', '#a8332d', '#1f6d48', '#cf9320', '#2a5796', '#6c3a86', '#d06a40'], r), bot: o.bot ?? pick(['#25324d', '#26272b', '#5b4d3c', '#3e4d5e', '#6d6a5e'], r), pat: o.pat ?? (r() > .45 ? 1 + Math.floor(r() * 5) : 0), hat: o.hat ?? (f ? pick(['afro', 'gele', 'braids', 'bun', 'braids'], r) : elder ? pick(['bowler', 'fila'], r) : pick(['low', 'low', 'low', 'cap'], r)), hatc: o.hatc ?? pick(['#a8332d', '#cf9320', '#1f6d48', '#1c1c22', '#6b2f86'], r), size: o.size ?? (.97 + r() * .06), shoe: o.shoe ?? pick(['#1c1b1b', '#e8e6df', '#5d3a22'], r), beard: o.beard ?? (!f && r() > .45), vest: o.vest, shades: o.shades, glasses: o.glasses, beads: o.beads ?? (style === 'chief'), hi: o.hi };
 }
 function build(o) {
-  const sv = LOD; if (o.hi) LOD = LOD === 'hi' ? 'x' : 'hi'; const b = o.body, M = META.bodies[b], J = M.j, sk = new Mix(), pa = new Mix(), pl = new Mix(), T = o.pat ? pa : pl, top = o.pat ? '#fff' : o.top, wear = o.style, long = ['shirt', 'senator', 'chief'].includes(wear), tuv = o.pat ? undefined : undefined;
+  const sv = LOD; LOD = best(o.hi ? (WANT === 'hi' ? 'x' : 'hi') : WANT); const b = o.body, M = META.bodies[b], J = M.j, sk = new Mix(), pa = new Mix(), pl = new Mix(), T = o.pat ? pa : pl, top = o.pat ? '#fff' : o.top, wear = o.style, long = ['shirt', 'senator', 'chief'].includes(wear), tuv = o.pat ? undefined : undefined;
   const G = 1.75, hipY = J[0][1], kneeY = J[12][1], ank = J[13][1], prof = y => { let a = M.prof[0]; for (const q of M.prof) if (Math.abs(q[0] - y) < Math.abs(a[0] - y)) a = q; return a; };
   sk.part('head', b, o.skin, { gain: G }); sk.part(long ? 'hand' : 'arm', b, o.skin, { gain: G }); if (['gown', 'wrapper', 'shorts'].includes(wear)) sk.part('shank', b, o.skin, { gain: G, keep: wear === 'shorts' ? undefined : (x, y) => y < (wear === 'gown' ? J[12][1] + .03 : J[13][1] + .16) }); for (const e of M.eyes) pl.eye(e);
   for (const [a, g, bf, bs] of [[J[13], -1, B_.footR, B_.shinR], [J[16], 1, B_.footL, B_.shinL]]) pl.shoe(a, g, bf, o.shoe, o.f ? .9 : 1);
@@ -93,7 +91,7 @@ function build(o) {
 }
 const names = Object.keys(B_);
 export function makePerson(o) {
-  const key = JSON.stringify(o); let q = cache.get(key); if (!q) cache.set(key, q = build(o)); const J = q.J, bones = names.map(n => { const b = new THREE.Bone(); b.name = n; return b; });
+  const key = best(o.hi ? (WANT === 'hi' ? 'x' : 'hi') : WANT) + JSON.stringify(o); let q = cache.get(key); if (!q) cache.set(key, q = build(o)); const J = q.J, bones = names.map(n => { const b = new THREE.Bone(); b.name = n; return b; });
   bones.forEach((b, i) => { const p = PAR[i], a = J[i], c = p >= 0 ? J[p] : [0, 0, 0]; b.position.set(a[0] - c[0], a[1] - c[1], a[2] - c[2]); if (p >= 0) bones[p].add(b); });
   const m = new THREE.SkinnedMesh(q.g, q.use); m.add(bones[0]); m.updateMatrixWorld(true); m.bind(new THREE.Skeleton(bones)); m.normalizeSkinWeights(); m.castShadow = m.receiveShadow = true; m.boundingSphere = new THREE.Sphere(new THREE.Vector3(0, .95, 0), 1.35);
   const root = new THREE.Group(); root.add(m); root.scale.setScalar(o.size || 1); root.rotation.order = 'YXZ'; const B = {}; bones.forEach(b => B[b.name] = b); const ln = (a, b) => Math.hypot(J[a][0] - J[b][0], J[a][1] - J[b][1], J[a][2] - J[b][2]); const Mt = META.bodies[o.body]; return { root, mesh: m, B, hy: J[0][1], mouth: new THREE.Vector3(0, Mt.chin + (Mt.top - Mt.chin) * .2 - J[4][1], Mt.hf - J[4][2] - .008), LG: [J[0][1] - J[11][1], ln(11, 12), ln(12, 13), J[13][1]], fk: {}, phase: Math.random() * 6, aim: 0, seed: Math.random() * 9 };

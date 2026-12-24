@@ -1,4 +1,4 @@
-// Turns the OpenStreetMap extract in data/ into public/warri.json and public/warri.bin
+// Turns the OpenStreetMap extract in data/ into public/warri.json and public/warri.bin (then run python tools/tiers.py)
 // Map data (c) OpenStreetMap contributors, ODbL.
 import fs from 'node:fs'; import { Path, smooth, waterMask, Grid, segD, clamp, BX, BZ, BW, BD } from '../src/geo.js';
 const rd = f => fs.readFileSync(new URL('../data/' + f + '.txt', import.meta.url), 'utf8').trim().split('\n'), dec = s => { let x = 0, z = 0; return s.split(' ').map((q, i) => { const [a, b] = q.split(',').map(Number); x = i ? x + a : a; z = i ? z + b : b; return [x, z]; }); };

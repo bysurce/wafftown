@@ -1,6 +1,6 @@
 // Real Warri: roads, river, network and collisions, from OpenStreetMap data prepared by tools/build_map.mjs
 import { Path, Grid, waterMask, segD, clamp, smooth, BX, BZ, BW, BD, MG } from './geo.js';
-const D = await (await fetch('./warri.json')).json(), BN = new DataView(await (await fetch('./warri.bin')).arrayBuffer());
+const D = await (await fetch('./warri.json')).json(), BN = new DataView(await new Response((await fetch('./warri.gzb')).body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 const un = (a, k = 10) => { const o = []; let x = 0, z = 0; for (let i = 0; i < a.length; i += 2) { x += a[i]; z += a[i + 1]; o.push([x / k, z / k]); } return o; };
 export const roads = D.roads.map(([c, n, f, w, p], id) => ({ fl: f >> 4 & 1, id, c, n, o: f & 1, rb: f >> 1 & 1, br: f >> 2 & 1, dual: f >> 3 & 1, w: w / 10, h: w / 20, p: un(p) })); for (const r of roads) r.path = new Path(r.p);
 export const rings = D.rings.map(([k, p]) => [k, un(p, 1)]), water = waterMask(rings), names = D.names, areas = D.areas, lms = D.lms, spec = D.spec, airs = D.airs, AIRR = roads.find(r => r.dual);
