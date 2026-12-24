@@ -1,0 +1,51 @@
+v|Paula's Marketplace|-2270,2161
+|Decency Communications|-2193,2194
+|Suzy Import & Scents|-2425,2117
+|Joy Abiding Ventures|-2104,1907
+|Victory Gadgets Emporium|-2237,2216
+v|Treasure Place Household Gifts|-2248,2194
+|La Dolce Essence|-2004,2305
+|Jido World|-2182,2128
+|BG Cosmetics|-1938,2327
+|Bibi Ventures|-2182,2183
+v|Warri Shopping Mall|-2160,2194
+|Total Diffusers and More|-1960,2294
+|Frankies World|-2304,2139
+|Primus Gadgets|-2570,2106
+|Firstroll Interior Decor|-2913,2028
+|Rewjido|-2115,2106
+|Teecee Computers|-1949,2349
+|Kperez|-2425,2106
+|DZ Zone Enterprises Edirin Games|444,-1156
+|Only One Pato's Gadget|588,-1079
+|Patnero PTI|477,-1134
+k|Effurun Market|610,-946
+|Splendour Enterprise|1419,-1278
+|KayOthKen Toy|1242,-1399
+|9mobile SIM Registration Centre|1198,-1278
+|Glorious Dan Shop|522,-1112
+|Gabbs|511,-2395
+|Editz Galleria|1718,-1278
+|Hari-Hans Cosmetics Shop|1552,-1974
+|Jizzyscloset|1541,-1068
+|Oyinkeski Global Concept Ltd|444,-1156
+|Dikopglobal|223,-2129
+|Jay's Enterprise|588,-1079
+|Chinice Gadget|2250,-2981
+|Warri Tech Hub|-686,-161
+|Techvilla Hub|-3799,-1820
+|Warri Innovation Hub|-963,2039
+|web3 Warri Creative Hub|544,-1576
+|SkysenxHub|-464,-95
+|NodeX iHub|-741,-261
+|Unicus Campus|1641,-2948
+|Hallmarkit Business Solutions Ltd|-1594,-1886
+|3C Hub|-2104,2205
+|Eddy Tech Computers|2206,-3003
+|MBZ Technology|-3799,447
+|Hubit Delivery and Pickup|-1572,-382
+|Logitech Arena|-442,2006
+|Royalline Technologies|1386,-957
+v|Cinema Clothing, Eboh Link Road|-3112,2050
+m|Lily Hospitals Ltd|-2293,2161
+r|K&Q Food Palace|-2680,1453

@@ -15,7 +15,7 @@ export function tex(c, { srgb = true, repeat = true } = {}) {
   if (repeat) t.wrapS = t.wrapT = THREE.RepeatWrapping;
   t.anisotropy = 8; return t;
 }
-export function speckle(g, w, h, n, cols, r, a = .15, s = 2) {
+export function speckle(g, w, h, n, cols, r, a = .15, s = 2) { return; // vector look: no grain
   for (let i = 0; i < n; i++) { g.globalAlpha = a * r(); g.fillStyle = pick(cols, r); const z = s * (0.4 + r()); g.fillRect(r() * w, r() * h, z, z); }
   g.globalAlpha = 1;
 }

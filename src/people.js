@@ -6,7 +6,7 @@ let BIN, META, LOD = 'hi'; export const setDetail = v => LOD = v;
 const skinTex = {};
 export async function loadPeople() {
   const b = await (await fetch('./people.bin')).arrayBuffer(), n = new Uint32Array(b, 0, 1)[0]; META = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, n))); BIN = { b, o: 4 + n };
-  const L = new THREE.TextureLoader(); await Promise.all(['skin_m1', 'skin_m2', 'skin_f'].map(async k => { const t = await L.loadAsync(`./${k}.jpg`); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; skinTex[k] = t; }));
+  const L = new THREE.TextureLoader(); await Promise.all(['skin_m1', 'skin_m2', 'skin_f'].map(async k => { const im = (await L.loadAsync(`./${k}.jpg`)).image, W = 512, cv = canvas(W, W, g => { g.filter = 'blur(1.5px)'; g.drawImage(im, 0, 0, W, W); }), g = cv.getContext('2d', { willReadFrequently: true }), d = g.getImageData(0, 0, W, W), a = d.data; let m = 0, n = 0; for (let i = 0; i < a.length; i += 64) { const v = a[i] * .5 + a[i + 1] * .4 + a[i + 2] * .1; if (v > 60) { m += v; n++; } } m /= n || 1; for (let i = 0; i < a.length; i += 4) { const v = (a[i] * .5 + a[i + 1] * .4 + a[i + 2] * .1) / m, q = v < .42 ? 62 : v < .7 ? 116 : 150; a[i] = q; a[i + 1] = q * .98; a[i + 2] = q * .96; } g.putImageData(d, 0, 0); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; skinTex[k] = t; }));
 }
 const arr = (T, off, n) => new T(BIN.b, BIN.o + off, n);
 const B_ = { hips: 0, spine: 1, chest: 2, neck: 3, head: 4, armR: 5, foreR: 6, handR: 7, armL: 8, foreL: 9, handL: 10, legR: 11, shinR: 12, footR: 13, legL: 14, shinL: 15, footL: 16 }, PAR = [-1, 0, 1, 2, 3, 2, 5, 6, 2, 8, 9, 0, 11, 12, 0, 14, 15];
@@ -47,7 +47,7 @@ function mats() {
   return patterns.mats = maps.map(map => new THREE.MeshStandardMaterial({ map, vertexColors: true, roughness: .86, side: THREE.DoubleSide, normalMap: folds, normalScale: new THREE.Vector2(.35, .35) }));
 }
 
-const skinM = {}; const skinMat = k => { if (skinM[k]) return skinM[k]; const m = skinM[k] = new THREE.MeshStandardMaterial({ map: skinTex[k], vertexColors: true, roughness: .58 }); m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor=mix(.97,roughnessFactor,smoothstep(.12,.36,dot(texture2D(map,vMapUv).rgb,vec3(.333))));'); }; return m; }; let plainM; const plain = () => plainM ||= new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .62, side: THREE.DoubleSide });
+const skinM = {}; const skinMat = k => { if (skinM[k]) return skinM[k]; const m = skinM[k] = new THREE.MeshStandardMaterial({ map: skinTex[k], vertexColors: true, roughness: .58 });return m; }; let plainM; const plain = () => plainM ||= new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .62, side: THREE.DoubleSide });
 const SKIN = ['#7a4a30', '#8c5839', '#693f28', '#9a6644', '#5b3522'];
 const cache = new Map();
 export function outfit(o = {}, r = Math.random) {

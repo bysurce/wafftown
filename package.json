@@ -9,9 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "@fontsource/bowlby-one": "^5.3.1",
+    "@neondatabase/serverless": "^1.2.2",
     "three": "0.187.0"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "vite": "^7.0.0"
   }
 }
